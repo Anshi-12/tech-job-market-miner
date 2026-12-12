@@ -1,0 +1,18 @@
+# Part 1 (Data Foundation and MLOps): everything needed to run part1_data/01-09 locally.
+# Install inside a virtual environment:  pip install -r requirements-part1.txt
+numpy
+pandas>=2.1,<3
+scipy
+scikit-learn>=1.4
+matplotlib
+pyarrow>=15
+pyyaml>=6
+pyspark>=3.5
+kagglehub>=0.3
+pandera>=0.20
+sentence-transformers>=3.0
+ydata-profiling>=4.8
+sweetviz>=2.3
+pandas-dq>=1.29
+ipykernel
+pytest

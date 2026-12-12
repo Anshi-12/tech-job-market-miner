@@ -1,0 +1,131 @@
+# Data contract for data/processed/postings_clean.parquet
+# Owner: Part 1 (Data Foundation and MLOps)
+# Every rule here is enforced by src/validate.py (pandera). Notebook 09 fails
+# loudly if the handoff file breaks any rule. Parts 2 and 3 may rely on it.
+
+version: 1.0
+dataset:
+  file: data/processed/postings_clean.parquet
+  grain: one row per de-duplicated tech job posting
+  primary_key: job_id
+  min_rows: 100
+
+columns:
+  job_id:
+    dtype: int64
+    nullable: false
+    unique: true
+    description: LinkedIn job posting ID
+  title:
+    dtype: str
+    nullable: false
+    description: Original job title
+  title_clean:
+    dtype: str
+    nullable: false
+    description: Lower-cased title without seniority words or bracketed notes
+  seniority:
+    dtype: str
+    nullable: false
+    allowed: [intern, entry, mid, senior, lead, manager, director, executive, unknown]
+    description: Seniority parsed from the title, falling back to LinkedIn experience level
+  company_id:
+    dtype: float64
+    nullable: true
+    description: LinkedIn company ID (float because it can be missing)
+  company_name:
+    dtype: str
+    nullable: true
+    description: Company name
+  location:
+    dtype: str
+    nullable: true
+    description: Location text as posted
+  state:
+    dtype: str
+    nullable: true
+    allowed: [AL, AK, AZ, AR, CA, CO, CT, DE, FL, GA, HI, ID, IL, IN, IA, KS, KY, LA, ME, MD, MA, MI, MN, MS, MO, MT, NE, NV, NH, NJ, NM, NY, NC, ND, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VT, VA, WA, WV, WI, WY, DC]
+    description: Two-letter US state parsed from location (missing for remote or national postings)
+  work_type:
+    dtype: str
+    nullable: false
+    allowed: [FULL_TIME, PART_TIME, CONTRACT, TEMPORARY, INTERNSHIP, VOLUNTEER, OTHER]
+    description: Employment type
+  experience_level:
+    dtype: str
+    nullable: true
+    description: LinkedIn experience level as posted
+  remote_allowed:
+    dtype: bool
+    nullable: false
+    description: True if the posting allows remote work
+  listed_date:
+    dtype: datetime64[ns]
+    nullable: false
+    min: "2015-01-01"
+    max: "2030-12-31"
+    description: Date and time the posting was listed
+  pay_period:
+    dtype: str
+    nullable: true
+    allowed: [HOURLY, DAILY, WEEKLY, BIWEEKLY, MONTHLY, YEARLY]
+    description: Pay period of the posted salary
+  salary_yearly_usd:
+    dtype: float64
+    nullable: true
+    min: 10000
+    max: 1000000
+    description: Posted salary converted to yearly USD. Missing when not posted. Use only this column as a salary target.
+  salary_imputed:
+    dtype: float64
+    nullable: false
+    min: 10000
+    max: 1000000
+    description: salary_yearly_usd with missing values filled by the method chosen in notebook 06. Never use as a target.
+  salary_is_imputed:
+    dtype: bool
+    nullable: false
+    description: True where salary_imputed was filled in rather than posted
+  description_clean:
+    dtype: str
+    nullable: false
+    min_length: 50
+    description: Job description with emails, phone numbers and URLs replaced by [EMAIL], [PHONE], [URL]
+  description_length:
+    dtype: int64
+    nullable: false
+    min: 50
+    description: Number of characters in description_clean
+  industries:
+    dtype: str
+    nullable: true
+    description: Industry names joined with "; "
+  job_functions:
+    dtype: str
+    nullable: true
+    description: LinkedIn job functions (the dataset's "skills" table) joined with "; ". These are broad functions, not fine-grained skills.
+  pii_email_count:
+    dtype: int64
+    nullable: false
+    min: 0
+    description: Emails removed from the description
+  pii_phone_count:
+    dtype: int64
+    nullable: false
+    min: 0
+    description: Phone numbers removed from the description
+  pii_url_count:
+    dtype: int64
+    nullable: false
+    min: 0
+    description: URLs removed from the description
+  dup_group_size:
+    dtype: int64
+    nullable: false
+    min: 1
+    description: Number of near-duplicate postings merged into this row (1 = unique)
+  tech_match_rule:
+    dtype: str
+    nullable: false
+    allowed: [title, job_function, title+job_function]
+    description: Which rule selected this posting as a tech posting

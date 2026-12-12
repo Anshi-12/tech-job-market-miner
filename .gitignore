@@ -1,0 +1,16 @@
+# Raw Kaggle data and large intermediates are rebuilt by the notebooks
+data/raw/
+data/interim/
+
+# Python and Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local secrets (Kaggle / API keys)
+kaggle.json
+.env
+
+# Local virtual environment
+.venv/
