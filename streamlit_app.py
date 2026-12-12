@@ -210,6 +210,11 @@ elif page == "Job Role Clusters":
         "Low silhouette scores indicate overlapping job roles."
     )
 
+
+    st.subheader("HDBSCAN Parameter Tuning")
+    show_table("hdbscan_tuning.csv")
+    show_figure("hdbscan_tuning.png")
+
 elif page == "Trends & Geography":
 
     st.subheader("Daily Job Posting Trends")
@@ -228,6 +233,40 @@ elif page == "Trends & Geography":
         "Salary availability varies across states."
     )
 
+
+    st.subheader("Weekly Skill Demand")
+    show_table("weekly_skill_trends.csv")
+    show_figure("weekly_skill_trends.png")
+
+    st.subheader("Seven-Day Skill Demand Forecast")
+    st.caption("Experimental forecast based on April 2024 data.")
+    show_figure("skill_demand_forecast.png")
+    show_table("skill_demand_forecast.csv")
+    show_table("forecast_evaluation.csv")
+
+    st.subheader("Interactive State Salary Map")
+
+    salary_map = pd.read_csv(DATA / "state_summary.csv")
+    salary_map = salary_map[salary_map["salary_count"] >= 30]
+
+    map_fig = px.choropleth(
+        salary_map,
+        locations="state",
+        locationmode="USA-states",
+        color="median_salary",
+        scope="usa",
+        hover_data=["job_count", "salary_count", "salary_coverage"],
+        color_continuous_scale="Viridis"
+    )
+
+    st.plotly_chart(map_fig, use_container_width=True)
+    show_figure("state_salary_top15.png")
+
+    st.subheader("Remote, Hybrid and On-site Analysis")
+    st.caption("Work arrangements inferred using text-based heuristics.")
+    show_table("work_arrangement_summary.csv")
+    show_figure("work_arrangement_analysis.png")
+
 elif page == "Model Evaluation":
 
     st.subheader("Teacher–Student Distillation")
@@ -243,6 +282,34 @@ elif page == "Model Evaluation":
         "Citation validity checks source IDs, "
         "not the correctness of every generated claim."
     )
+
+
+    st.subheader("Final Ten-Question RAG Evaluation")
+
+    evaluation_path = DATA / "rag_evaluation_10_questions.csv"
+
+    if evaluation_path.exists():
+        evaluation = pd.read_csv(evaluation_path)
+
+        c1, c2, c3 = st.columns(3)
+
+        c1.metric(
+            "Questions Passed",
+            f"{evaluation['Passed'].sum()}/{len(evaluation)}"
+        )
+
+        c2.metric(
+            "Citation Validity",
+            f"{evaluation['Citation Accuracy (%)'].mean():.1f}%"
+        )
+
+        c3.metric(
+            "Average Response Time",
+            f"{evaluation['Response Time (s)'].mean():.2f} s"
+        )
+
+        st.dataframe(evaluation, use_container_width=True)
+        st.caption("Citation validity measures retrieved job ID matching, not complete factual accuracy.")
 
 elif page == "AI Career Agent":
 
