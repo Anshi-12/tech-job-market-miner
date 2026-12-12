@@ -57,7 +57,9 @@ page = st.sidebar.radio(
         "Job Role Clusters",
         "Trends & Geography",
         "Model Evaluation",
-        "AI Career Agent"
+        "AI Career Agent",
+        "Career Chat",
+        "Part 3 Model Integration"
     ]
 )
 
@@ -194,6 +196,10 @@ elif page == "Skill Network":
         st.info("Displaying the saved skill network.")
         show_figure("skill_graph.png")
 
+    st.subheader("Skill Communities versus Job Roles")
+    show_figure("community_role_comparison.png")
+    show_table("community_role_comparison.csv")
+
 elif page == "Job Role Clusters":
 
     st.subheader("Eight Discovered Job Role Groups")
@@ -234,6 +240,16 @@ elif page == "Trends & Geography":
     )
 
 
+    st.subheader("Top 20 Weekly Skill Counts")
+    show_figure("weekly_top20_skill_counts.png")
+    show_table("weekly_top20_skill_counts.csv")
+    show_table("weekly_top20_coverage.csv")
+    st.subheader("Exponential Smoothing versus Naive Baseline")
+    st.caption("Only three observed weeks; boundary weeks are incomplete. Results are experimental.")
+    show_table("weekly_top20_forecast_evaluation.csv")
+    show_figure("top20_smoothing_evaluation.png")
+    show_table("top20_daily_smoothing_evaluation.csv")
+
     st.subheader("Weekly Skill Demand")
     show_table("weekly_skill_trends.csv")
     show_figure("weekly_skill_trends.png")
@@ -271,6 +287,7 @@ elif page == "Model Evaluation":
 
     st.subheader("Teacher–Student Distillation")
     show_table("distillation_results.csv")
+    show_table("distillation_cost_comparison.csv")
     show_figure("distillation_performance.png")
     show_figure("distillation_speed.png")
     show_figure("student_threshold_optimization.png")
@@ -286,7 +303,10 @@ elif page == "Model Evaluation":
 
     st.subheader("Final Ten-Question RAG Evaluation")
 
-    evaluation_path = DATA / "rag_evaluation_10_questions.csv"
+    evaluation_path = DATA / "rag_evaluation_faiss_rechecked.csv"
+    if not evaluation_path.exists():
+        st.caption("Historical NumPy retrieval evaluation; FAISS evaluation not yet run.")
+        evaluation_path = DATA / "rag_evaluation_10_questions.csv"
 
     if evaluation_path.exists():
         evaluation = pd.read_csv(evaluation_path)
@@ -449,7 +469,7 @@ elif page == "AI Career Agent":
                         st.subheader("AI Learning Roadmap")
 
                         if (
-                            verification["unique_citations"] == 0
+                            verification["job_citations"] == 0
                             or verification["invalid_citations"] > 0
                         ):
                             st.warning(
@@ -471,3 +491,126 @@ elif page == "AI Career Agent":
             except Exception as e:
                 st.error(f"Analysis failed: {type(e).__name__}")
 
+
+
+elif page == "Career Chat":
+
+    st.header("Career Analyst Chat")
+
+    st.caption(
+        "Conversational AI powered by FAISS and Gemini. "
+        "Historical April 2024 job data."
+    )
+
+    existing = st.text_input(
+        "Your current skills",
+        "Python, SQL, Git",
+        key="chat_skills"
+    )
+
+    if "career_messages" not in st.session_state:
+        st.session_state.career_messages = []
+
+    if st.button("Clear conversation"):
+        st.session_state.career_messages = []
+        st.session_state.pop("career_topic", None)
+        st.rerun()
+
+    messages = st.session_state.career_messages
+
+    for message in messages:
+        with st.chat_message(message["role"]):
+            st.markdown(message["content"])
+
+    question = st.chat_input("Ask me about your career")
+
+    if question:
+
+        history = messages[-6:].copy()
+
+        messages.append({
+            "role": "user",
+            "content": question
+        })
+
+        with st.chat_message("user"):
+            st.markdown(question)
+
+        normalized = question.lower().strip(" !?.")
+
+        greetings = {
+            "hi", "hello", "hey",
+            "good morning", "good evening"
+        }
+
+        followups = {
+            "tell me more", "more", "continue",
+            "elaborate", "explain more",
+            "why", "how", "what else"
+        }
+
+        with st.chat_message("assistant"):
+
+            if normalized in greetings:
+
+                answer = (
+                    "Hi! How can I help with your career today? "
+                    "You can ask me about skills, job roles, "
+                    "salary patterns or learning roadmaps."
+                )
+
+            elif (
+                normalized in followups
+                and "career_topic" not in st.session_state
+            ):
+
+                answer = (
+                    "Of course! Which career or skill "
+                    "would you like to explore?"
+                )
+
+            else:
+
+                if normalized not in followups:
+                    st.session_state.career_topic = question
+
+                topic = st.session_state.career_topic
+
+                try:
+                    agent = load_agent()
+
+                    if agent.client is None:
+
+                        answer = "Please configure GEMINI_API_KEY."
+
+                    else:
+
+                        with st.spinner("Analyzing your question..."):
+
+                            answer = agent.conversational_reply(
+                                topic,
+                                question,
+                                [x.strip() for x in existing.split(",")
+                                 if x.strip()],
+                                history
+                            )
+
+                except Exception as exc:
+
+                    answer = f"Chat error: {type(exc).__name__}"
+
+            st.markdown(answer)
+
+            messages.append({
+                "role": "assistant",
+                "content": answer
+            })
+
+
+elif page == "Part 3 Model Integration":
+    st.header("Predictive Models — Team Integration")
+    st.subheader("Salary Estimator")
+    st.info("Requires Part 3's salary predictor and prediction interval interface.")
+    st.subheader("Fake-Posting Checker")
+    st.info("Requires Part 3's calibrated fraud model and SHAP explanation interface.")
+    st.caption("These are explicit integration placeholders, not model predictions.")

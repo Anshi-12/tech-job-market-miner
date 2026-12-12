@@ -1,0 +1,11 @@
+Question,Role,State,Retrieved Jobs,Unique Citations,Job Citations,Rule Citations,Cluster Citations,Valid Citations,Invalid Citations,Citation Accuracy (%),Response Time (s),Passed
+1,Machine Learning Engineer,CA,20,13,8,3,2,13,0,100.0,4.306898582995927,True
+2,Data Scientist,NY,20,11,7,3,1,11,0,100.0,7.868897416999971,True
+3,Cloud Engineer,TX,20,10,7,2,1,10,0,100.0,3.6359160840002005,True
+4,Full Stack Developer,Any,20,14,7,5,2,14,0,100.0,3.97702108300291,True
+5,Cybersecurity Analyst,VA,20,11,10,0,1,11,0,100.0,3.8156549999985145,True
+6,Data Engineer,Any,20,17,13,2,2,17,0,100.0,4.930741791999026,True
+7,DevOps Engineer,Any,20,13,10,2,1,13,0,100.0,3.9634358339972096,True
+8,Mobile App Developer,Any,20,10,10,0,0,10,0,100.0,3.694158875005087,True
+9,Business Analyst,CA,20,14,9,2,3,14,0,100.0,4.8180024579996825,True
+10,Software Engineer,WA,20,20,17,2,1,20,0,100.0,4.306461874999513,True
