@@ -1,0 +1,5 @@
+career,state,retrieved_jobs,mean_similarity,citations,valid_citations,citation_accuracy,location_filter_pass,response_seconds,status
+Data Scientist,CA,20,0.5733058,9,9,1.0,True,4.308718917003716,PASS
+Cloud DevOps Engineer,TX,20,0.7019192,7,7,1.0,True,3.739472499997646,PASS
+Full Stack Software Engineer,All,20,0.6947104,18,18,1.0,True,4.942958459003421,PASS
+Cybersecurity Analyst,All,20,0.7205452,13,13,1.0,True,3.600920832999691,PASS

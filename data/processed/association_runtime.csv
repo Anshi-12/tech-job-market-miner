@@ -1,0 +1,3 @@
+Algorithm,Frequent Itemsets,Runtime (seconds)
+Apriori,843,0.05693874999997206
+FP-Growth,843,0.06817983300425112

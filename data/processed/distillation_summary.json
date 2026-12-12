@@ -1,0 +1,12 @@
+{
+  "teacher_model": "gemini-3.5-flash-lite",
+  "training_postings": 1500,
+  "evaluation_postings": 100,
+  "evaluation_input_tokens": 77547,
+  "evaluation_output_tokens": 4255,
+  "teacher_api_seconds": 31.279981294006575,
+  "student_inference_seconds": 0.05948674999672221,
+  "speedup": 525.8310681913223,
+  "student_threshold": 0.45,
+  "student_training_seconds": 2.3721656249981606
+}

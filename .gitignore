@@ -14,3 +14,8 @@ kaggle.json
 
 # Local virtual environment
 .venv/
+
+# Local system files and secrets
+.DS_Store
+.streamlit/secrets.toml
+.env.*
