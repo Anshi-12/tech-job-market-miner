@@ -1,0 +1,16 @@
+{
+  "rows_in": 11675,
+  "exact_duplicates_removed": 814,
+  "near_duplicates_removed": 672,
+  "rows_out": 10189,
+  "threshold_same_company": 0.97,
+  "title_similarity_min": 0.6,
+  "embedding": {
+    "method": "tfidf-svd-fallback",
+    "model": "TfidfVectorizer+TruncatedSVD",
+    "dim": 256,
+    "device": "cpu",
+    "normalized": true,
+    "seconds": 13.5
+  }
+}

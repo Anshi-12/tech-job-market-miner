@@ -1,0 +1,8 @@
+{
+  "method": "tfidf-svd-fallback",
+  "model": "TfidfVectorizer+TruncatedSVD",
+  "dim": 256,
+  "device": "cpu",
+  "normalized": true,
+  "seconds": 13.5
+}

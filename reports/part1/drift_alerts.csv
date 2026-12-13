@@ -1,0 +1,10 @@
+batch,feature,PSI,level
+chunk_00,salary_yearly_usd,0.107,moderate
+chunk_00,topic,0.185,moderate
+chunk_01,topic,0.127,moderate
+chunk_02,topic,0.126,moderate
+chunk_03,topic,0.107,moderate
+chunk_05,description_length,0.149,moderate
+chunk_05,work_type,0.121,moderate
+chunk_06,description_length,0.197,moderate
+chunk_06,topic,0.122,moderate

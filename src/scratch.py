@@ -1,9 +1,10 @@
-"""Algorithms written from scratch (NumPy / pure Python only) for Part 1.
+"""Algorithms written from scratch (NumPy / pure Python only).
 
 Each function is checked against a library version in the notebooks:
 - missing_value_report  vs  pandas isna()          (notebook 03)
 - pairwise_cosine_distance  vs  sklearn cosine_distances  (notebook 05)
 - psi / psi_categorical  vs  hand-computed examples    (notebook 08)
+- stratified_split / baselines / knn_classify vs scikit-learn (Part 3)
 """
 from __future__ import annotations
 
@@ -11,6 +12,83 @@ import itertools
 import math
 
 import numpy as np
+
+
+# ---------------------------------------------------------------- Part 3 evaluation utilities
+def stratified_split(y, test_size=0.2, random_state=42):
+    """Return train/test indices while preserving class proportions.
+
+    This is intentionally implemented from scratch for the course requirement.
+    The split is deterministic for a fixed seed and never looks at features.
+    """
+    y = np.asarray(y)
+    if y.ndim != 1 or len(y) == 0:
+        raise ValueError("y must be a non-empty one-dimensional array")
+    if not 0 < test_size < 1:
+        raise ValueError("test_size must be between 0 and 1")
+
+    rng = np.random.default_rng(random_state)
+    train, test = [], []
+    for label in np.unique(y):
+        indices = np.flatnonzero(y == label)
+        rng.shuffle(indices)
+        n_test = max(1, int(round(len(indices) * test_size)))
+        if n_test >= len(indices) and len(indices) > 1:
+            n_test = len(indices) - 1
+        test.extend(indices[:n_test].tolist())
+        train.extend(indices[n_test:].tolist())
+
+    rng.shuffle(train)
+    rng.shuffle(test)
+    return np.asarray(train, dtype=int), np.asarray(test, dtype=int)
+
+
+def majority_class_baseline(y_train, y_test):
+    """Predictions and a simple accuracy score for the majority class."""
+    y_train, y_test = np.asarray(y_train), np.asarray(y_test)
+    if len(y_train) == 0:
+        raise ValueError("y_train cannot be empty")
+    values, counts = np.unique(y_train, return_counts=True)
+    majority = values[np.argmax(counts)]
+    predictions = np.full(len(y_test), majority, dtype=y_train.dtype)
+    return predictions, float(np.mean(predictions == y_test)) if len(y_test) else float("nan")
+
+
+def mean_baseline(y_train, y_test):
+    """Predictions and MSE/MAE for a mean regression baseline."""
+    y_train, y_test = np.asarray(y_train, dtype=float), np.asarray(y_test, dtype=float)
+    if len(y_train) == 0:
+        raise ValueError("y_train cannot be empty")
+    prediction = float(np.mean(y_train))
+    predictions = np.full(len(y_test), prediction, dtype=float)
+    errors = predictions - y_test
+    return {
+        "prediction": prediction,
+        "predictions": predictions,
+        "rmse": float(np.sqrt(np.mean(errors ** 2))) if len(y_test) else float("nan"),
+        "mae": float(np.mean(np.abs(errors))) if len(y_test) else float("nan"),
+    }
+
+
+def knn_classify(X_train, y_train, X_test, k=5):
+    """Predict labels with Euclidean k-nearest neighbours from scratch."""
+    X_train = np.asarray(X_train, dtype=float)
+    X_test = np.asarray(X_test, dtype=float)
+    y_train = np.asarray(y_train)
+    if X_train.ndim != 2 or X_test.ndim != 2 or X_train.shape[1] != X_test.shape[1]:
+        raise ValueError("X_train and X_test must be 2-D with matching feature counts")
+    if len(X_train) != len(y_train) or len(X_train) == 0:
+        raise ValueError("X_train and y_train must have matching non-zero lengths")
+    if not 1 <= k <= len(X_train):
+        raise ValueError("k must be between 1 and the number of training rows")
+
+    predictions = []
+    for row in X_test:
+        distances = np.sqrt(np.sum((X_train - row) ** 2, axis=1))
+        nearest = np.argsort(distances, kind="stable")[:k]
+        labels, counts = np.unique(y_train[nearest], return_counts=True)
+        predictions.append(labels[np.argmax(counts)])
+    return np.asarray(predictions, dtype=y_train.dtype)
 
 
 # ---------------------------------------------------------------- missing values

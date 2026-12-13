@@ -19,3 +19,13 @@ kaggle.json
 .DS_Store
 .streamlit/secrets.toml
 .env.*
+
+# Part 3 local artifacts
+archive/
+archive.zip
+.venv*/
+mlflow.db
+mlruns/
+
+# Local integration artifacts
+data/local/

@@ -1,0 +1,17 @@
+{
+  "batching": "8 equal time-ordered chunks",
+  "batches": 8,
+  "reference_rows": 2547,
+  "max_psi_by_feature": {
+    "salary_yearly_usd": 0.107,
+    "description_length": 0.197,
+    "salary_missing": 0.012,
+    "work_type": 0.121,
+    "seniority": 0.057,
+    "remote_allowed": 0.008,
+    "topic": 0.185
+  },
+  "alerts": 9,
+  "batches_failing_contract": 0,
+  "action_rule": "PSI > 0.25 on a model input, or any contract failure: retrain or investigate before trusting predictions."
+}

@@ -1,0 +1,12 @@
+rule,rows_before,rows_after,rows_removed,rows_changed,note
+R1 drop duplicate job_id,11681,11681,0,0,
+R2 drop missing title,11681,11681,0,0,
+R3 drop description under 50 characters,11681,11675,6,0,includes missing descriptions
+"R4 remove emails, phones and URLs",11675,11675,0,3329,"2424 emails, 1235 phones, 2207 URLs"
+R5 convert salary to yearly USD,11675,11675,0,3413,rows with a usable yearly salary
+R6 null non-USD salary,11675,11675,0,1,
+R7 null salary outside $10k-$1M,11675,11675,0,58,
+R8 clean title and parse seniority,11675,11675,0,9608,rows with a known seniority
+R9 standardise work type,11675,11675,0,32,rows mapped to OTHER
+R10 parse US state from location,11675,11675,0,8472,rows with a state
+R11 drop missing or impossible listing date,11675,11675,0,0,

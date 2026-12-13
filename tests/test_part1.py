@@ -72,8 +72,10 @@ def test_pii_scrubbing():
 def test_tech_filter_keeps_tech_and_drops_lookalikes():
     titles = pd.Series(["Senior Software Engineer", "IT Support Specialist", "Security Officer",
                         "Mobile Mechanic", "Machine Learning Engineer", "Registered Nurse",
-                        "Cybersecurity Analyst", "Make it happen coordinator"])
-    assert tech_title_match(titles).tolist() == [True, True, False, False, True, False, True, False]
+                        "Cybersecurity Analyst", "Make it happen coordinator", "Front End Developer",
+                        "Front End Entry Level", "Business Developer", "Medical Coder", "CNC Programmer"])
+    assert tech_title_match(titles).tolist() == [True, True, False, False, True, False, True, False, True,
+                                                 False, False, False, False]
 
 
 def test_titles_seniority_state_worktype():

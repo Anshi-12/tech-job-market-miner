@@ -1,0 +1,2 @@
+target,interval_level,calibration_rows,test_rows,conformal_radius,coverage,mean_interval_width,rmse,mae,r2
+salary_yearly_usd,0.9,487,642,56753.2078224296,0.8956386292834891,113506.41564485921,56832.61174971846,31300.39997912797,0.30242761135090057

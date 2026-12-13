@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "target": "salary_yearly_usd",
+  "salary_rows": 3067,
+  "train_rows": 2425,
+  "test_rows": 642,
+  "train_companies": 1204,
+  "test_companies": 302,
+  "company_overlap": 0
+}

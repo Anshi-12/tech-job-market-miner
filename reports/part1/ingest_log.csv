@@ -1,0 +1,7 @@
+step,rows,note
+postings loaded,123849,
+postings with a valid job_id,123849,rows whose job_id is not a number are dropped
++ job functions,123849,
++ industries,123849,
++ companies,123849,
+tech postings kept,11681,"title rule (IT job function recorded, not used alone)"

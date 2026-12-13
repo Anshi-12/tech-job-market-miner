@@ -1,0 +1,51 @@
+term,coefficient,direction
+data entry,3.4423727407338562,fraud
+below link,3.4235470296909996,fraud
+using below,3.412984105407996,fraud
+assistant,3.235678739856961,fraud
+apply using,3.172857493357597,fraud
+administrative,3.068024908000453,fraud
+link,2.9316875149928636,fraud
+earn,2.564076665236641,fraud
+entry,2.5368478382314192,fraud
+hospital,2.523353384173263,fraud
+line requirements,2.4379466091371897,fraud
+000,2.387395917282468,fraud
+receptionist,2.363613505140974,fraud
+administrative assistant,2.339367249564198,fraud
+money,2.2650715165588653,fraud
+accion,2.224144051352457,fraud
+clerk,2.21390819455219,fraud
+high school,2.080825575816533,fraud
+offshore,2.056739513238288,fraud
+customer service,2.005969000128566,fraud
+cash,2.0040065539111303,fraud
+no,1.9371892207567147,fraud
+oil and,1.9026301233044962,fraud
+income,1.8820602628335588,fraud
+below,1.8624603458920652,fraud
+our,-2.7706580366775033,legitimate
+digital,-2.183626943859742,legitimate
+growing,-2.105943802131597,legitimate
+web,-2.073348977525505,legitimate
+companies,-2.023669725292174,legitimate
+english,-1.9501420270247982,legitimate
+of our,-1.7898239641211442,legitimate
+it,-1.7103400600787846,legitimate
+based,-1.6768115386558915,legitimate
+by,-1.6735397772399356,legitimate
+new,-1.6700999072699851,legitimate
+our clients,-1.65649287812606,legitimate
+software,-1.6498283273087502,legitimate
+marketing,-1.6340853208453379,legitimate
+media,-1.6336226584790525,legitimate
+team,-1.6261600070716822,legitimate
+recruitment,-1.5917250144824047,legitimate
+social,-1.5368465651887009,legitimate
+an,-1.5221242173744651,legitimate
+client,-1.5179193280028038,legitimate
+search,-1.5133480280625797,legitimate
+about,-1.4566411873587881,legitimate
+clients,-1.4457928106238458,legitimate
+fun,-1.4420441071850802,legitimate
+the right,-1.4219911769278064,legitimate
