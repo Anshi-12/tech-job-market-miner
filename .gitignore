@@ -15,10 +15,17 @@ kaggle.json
 # Local virtual environment
 .venv/
 
-# Kaggle download kept next to the repo
+# Local system files and secrets
+.DS_Store
+.streamlit/secrets.toml
+.env.*
+
+# Part 3 local artifacts
 archive/
 archive.zip
-
 .venv*/
 mlflow.db
 mlruns/
+
+# Local integration artifacts
+data/local/

@@ -1,0 +1,2150 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-11">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="4" title="support" type="double" />
+      <attribute id="5" title="distance" type="double" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="degree_centrality" type="double" />
+      <attribute id="1" title="betweenness" type="double" />
+      <attribute id="2" title="pagerank" type="double" />
+      <attribute id="3" title="community" type="long" />
+    </attributes>
+    <nodes>
+      <node id="AWS" label="AWS">
+        <attvalues>
+          <attvalue for="0" value="0.29" />
+          <attvalue for="1" value="0.04202020202020202" />
+          <attvalue for="2" value="0.04031905604861849" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="Agile" label="Agile">
+        <attvalues>
+          <attvalue for="0" value="0.25" />
+          <attvalue for="1" value="0.02" />
+          <attvalue for="2" value="0.026503437510074095" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="Airflow" label="Airflow">
+        <attvalues>
+          <attvalue for="0" value="0.01" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.004150944190590505" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="Android" label="Android">
+        <attvalues>
+          <attvalue for="0" value="0.01" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.01638001601607862" />
+          <attvalue for="3" value="1" />
+        </attvalues>
+      </node>
+      <node id="Angular" label="Angular">
+        <attvalues>
+          <attvalue for="0" value="0.07" />
+          <attvalue for="1" value="0.0024242424242424242" />
+          <attvalue for="2" value="0.012880163892842555" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="Ansible" label="Ansible">
+        <attvalues>
+          <attvalue for="0" value="0.1" />
+          <attvalue for="1" value="0.021212121212121213" />
+          <attvalue for="2" value="0.025716347559076272" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="Apache Flink" label="Apache Flink">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="2" />
+        </attvalues>
+      </node>
+      <node id="Apache Spark" label="Apache Spark">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="3" />
+        </attvalues>
+      </node>
+      <node id="Azure" label="Azure">
+        <attvalues>
+          <attvalue for="0" value="0.22" />
+          <attvalue for="1" value="0.012525252525252526" />
+          <attvalue for="2" value="0.026586501761628096" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="BigQuery" label="BigQuery">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="4" />
+        </attvalues>
+      </node>
+      <node id="C#" label="C#">
+        <attvalues>
+          <attvalue for="0" value="0.06" />
+          <attvalue for="1" value="0.0012121212121212121" />
+          <attvalue for="2" value="0.008486901168849363" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="C++" label="C++">
+        <attvalues>
+          <attvalue for="0" value="0.03" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.006817533347257806" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="CI/CD" label="CI/CD">
+        <attvalues>
+          <attvalue for="0" value="0.15" />
+          <attvalue for="1" value="0.0048484848484848485" />
+          <attvalue for="2" value="0.028569055499953443" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="CSS" label="CSS">
+        <attvalues>
+          <attvalue for="0" value="0.06" />
+          <attvalue for="1" value="0.00020202020202020202" />
+          <attvalue for="2" value="0.01769401605233528" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="CloudFormation" label="CloudFormation">
+        <attvalues>
+          <attvalue for="0" value="0.01" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.0048583676284841065" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="Computer Vision" label="Computer Vision">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="6" />
+        </attvalues>
+      </node>
+      <node id="Cybersecurity" label="Cybersecurity">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="7" />
+        </attvalues>
+      </node>
+      <node id="Cypress" label="Cypress">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="8" />
+        </attvalues>
+      </node>
+      <node id="Dart" label="Dart">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="9" />
+        </attvalues>
+      </node>
+      <node id="Data Warehouse" label="Data Warehouse">
+        <attvalues>
+          <attvalue for="0" value="0.03" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.009896245400916229" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="Databricks" label="Databricks">
+        <attvalues>
+          <attvalue for="0" value="0.03" />
+          <attvalue for="1" value="0.0022222222222222222" />
+          <attvalue for="2" value="0.006781656263407414" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="Deep Learning" label="Deep Learning">
+        <attvalues>
+          <attvalue for="0" value="0.02" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.008879623143956433" />
+          <attvalue for="3" value="25" />
+        </attvalues>
+      </node>
+      <node id="DevOps" label="DevOps">
+        <attvalues>
+          <attvalue for="0" value="0.14" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.02151469183646568" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="Django" label="Django">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="10" />
+        </attvalues>
+      </node>
+      <node id="Docker" label="Docker">
+        <attvalues>
+          <attvalue for="0" value="0.12" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.023606657048196356" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="DynamoDB" label="DynamoDB">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="11" />
+        </attvalues>
+      </node>
+      <node id="ETL" label="ETL">
+        <attvalues>
+          <attvalue for="0" value="0.06" />
+          <attvalue for="1" value="0.0038383838383838384" />
+          <attvalue for="2" value="0.015857994252406932" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="Elasticsearch" label="Elasticsearch">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="12" />
+        </attvalues>
+      </node>
+      <node id="Express.js" label="Express.js">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="13" />
+        </attvalues>
+      </node>
+      <node id="FastAPI" label="FastAPI">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="14" />
+        </attvalues>
+      </node>
+      <node id="Flask" label="Flask">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="15" />
+        </attvalues>
+      </node>
+      <node id="Flutter" label="Flutter">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="16" />
+        </attvalues>
+      </node>
+      <node id="GCP" label="GCP">
+        <attvalues>
+          <attvalue for="0" value="0.06" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.0095774334886112" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="Generative AI" label="Generative AI">
+        <attvalues>
+          <attvalue for="0" value="0.01" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.005958292667568305" />
+          <attvalue for="3" value="25" />
+        </attvalues>
+      </node>
+      <node id="Git" label="Git">
+        <attvalues>
+          <attvalue for="0" value="0.1" />
+          <attvalue for="1" value="0.00909090909090909" />
+          <attvalue for="2" value="0.014313409132513838" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="GitHub" label="GitHub">
+        <attvalues>
+          <attvalue for="0" value="0.09" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.01352806268403556" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="GitLab" label="GitLab">
+        <attvalues>
+          <attvalue for="0" value="0.03" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.007884604294271194" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="Go" label="Go">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="18" />
+        </attvalues>
+      </node>
+      <node id="GraphQL" label="GraphQL">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="19" />
+        </attvalues>
+      </node>
+      <node id="HTML" label="HTML">
+        <attvalues>
+          <attvalue for="0" value="0.05" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.014845818706988452" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="Hadoop" label="Hadoop">
+        <attvalues>
+          <attvalue for="0" value="0.02" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.005079140965277989" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="Hugging Face" label="Hugging Face">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="20" />
+        </attvalues>
+      </node>
+      <node id="JUnit" label="JUnit">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="21" />
+        </attvalues>
+      </node>
+      <node id="Java" label="Java">
+        <attvalues>
+          <attvalue for="0" value="0.24" />
+          <attvalue for="1" value="0.01717171717171717" />
+          <attvalue for="2" value="0.03153424431357543" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="JavaScript" label="JavaScript">
+        <attvalues>
+          <attvalue for="0" value="0.13" />
+          <attvalue for="1" value="0.02" />
+          <attvalue for="2" value="0.027586699005063237" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="Jenkins" label="Jenkins">
+        <attvalues>
+          <attvalue for="0" value="0.13" />
+          <attvalue for="1" value="0.01818181818181818" />
+          <attvalue for="2" value="0.02637629583938684" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="Jira" label="Jira">
+        <attvalues>
+          <attvalue for="0" value="0.01" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.0036321156804131416" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="Kafka" label="Kafka">
+        <attvalues>
+          <attvalue for="0" value="0.07" />
+          <attvalue for="1" value="0.00040404040404040404" />
+          <attvalue for="2" value="0.010968695211799977" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="Keras" label="Keras">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="22" />
+        </attvalues>
+      </node>
+      <node id="Kotlin" label="Kotlin">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="23" />
+        </attvalues>
+      </node>
+      <node id="Kubernetes" label="Kubernetes">
+        <attvalues>
+          <attvalue for="0" value="0.15" />
+          <attvalue for="1" value="0.008282828282828282" />
+          <attvalue for="2" value="0.030039657108530606" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="LLM" label="LLM">
+        <attvalues>
+          <attvalue for="0" value="0.02" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.0071952800803364615" />
+          <attvalue for="3" value="25" />
+        </attvalues>
+      </node>
+      <node id="Linux" label="Linux">
+        <attvalues>
+          <attvalue for="0" value="0.03" />
+          <attvalue for="1" value="0.00202020202020202" />
+          <attvalue for="2" value="0.00741286519356587" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="MLOps" label="MLOps">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="24" />
+        </attvalues>
+      </node>
+      <node id="Machine Learning" label="Machine Learning">
+        <attvalues>
+          <attvalue for="0" value="0.07" />
+          <attvalue for="1" value="0.01191919191919192" />
+          <attvalue for="2" value="0.031477096884856635" />
+          <attvalue for="3" value="25" />
+        </attvalues>
+      </node>
+      <node id="Microservices" label="Microservices">
+        <attvalues>
+          <attvalue for="0" value="0.09" />
+          <attvalue for="1" value="0.00020202020202020202" />
+          <attvalue for="2" value="0.0134267366514703" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="MongoDB" label="MongoDB">
+        <attvalues>
+          <attvalue for="0" value="0.02" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.004854257227819715" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="MySQL" label="MySQL">
+        <attvalues>
+          <attvalue for="0" value="0.08" />
+          <attvalue for="1" value="0.01090909090909091" />
+          <attvalue for="2" value="0.017799528826876684" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="NLP" label="NLP">
+        <attvalues>
+          <attvalue for="0" value="0.02" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.007959276748169097" />
+          <attvalue for="3" value="25" />
+        </attvalues>
+      </node>
+      <node id="Node.js" label="Node.js">
+        <attvalues>
+          <attvalue for="0" value="0.06" />
+          <attvalue for="1" value="0.007070707070707071" />
+          <attvalue for="2" value="0.012855675980053681" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="NumPy" label="NumPy">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="26" />
+        </attvalues>
+      </node>
+      <node id="OAuth" label="OAuth">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="27" />
+        </attvalues>
+      </node>
+      <node id="OWASP" label="OWASP">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="28" />
+        </attvalues>
+      </node>
+      <node id="Object Oriented Programming" label="Object Oriented Programming">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="29" />
+        </attvalues>
+      </node>
+      <node id="Oracle" label="Oracle">
+        <attvalues>
+          <attvalue for="0" value="0.02" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.005573799454909087" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="PHP" label="PHP">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="30" />
+        </attvalues>
+      </node>
+      <node id="Pandas" label="Pandas">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="31" />
+        </attvalues>
+      </node>
+      <node id="Penetration Testing" label="Penetration Testing">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="32" />
+        </attvalues>
+      </node>
+      <node id="Playwright" label="Playwright">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="33" />
+        </attvalues>
+      </node>
+      <node id="PostgreSQL" label="PostgreSQL">
+        <attvalues>
+          <attvalue for="0" value="0.06" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.013313250446737953" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="Power BI" label="Power BI">
+        <attvalues>
+          <attvalue for="0" value="0.04" />
+          <attvalue for="1" value="0.00101010101010101" />
+          <attvalue for="2" value="0.011302215258654397" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="PySpark" label="PySpark">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="34" />
+        </attvalues>
+      </node>
+      <node id="PyTorch" label="PyTorch">
+        <attvalues>
+          <attvalue for="0" value="0.03" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.02799876778809091" />
+          <attvalue for="3" value="25" />
+        </attvalues>
+      </node>
+      <node id="Pytest" label="Pytest">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="35" />
+        </attvalues>
+      </node>
+      <node id="Python" label="Python">
+        <attvalues>
+          <attvalue for="0" value="0.4" />
+          <attvalue for="1" value="0.08242424242424243" />
+          <attvalue for="2" value="0.04833341845689108" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="R" label="R">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="36" />
+        </attvalues>
+      </node>
+      <node id="RAG" label="RAG">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="37" />
+        </attvalues>
+      </node>
+      <node id="REST API" label="REST API">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="38" />
+        </attvalues>
+      </node>
+      <node id="React" label="React">
+        <attvalues>
+          <attvalue for="0" value="0.08" />
+          <attvalue for="1" value="0.0028282828282828283" />
+          <attvalue for="2" value="0.02133219437716966" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="Redis" label="Redis">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="39" />
+        </attvalues>
+      </node>
+      <node id="Ruby" label="Ruby">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="40" />
+        </attvalues>
+      </node>
+      <node id="Rust" label="Rust">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="41" />
+        </attvalues>
+      </node>
+      <node id="SAML" label="SAML">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="42" />
+        </attvalues>
+      </node>
+      <node id="SIEM" label="SIEM">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="43" />
+        </attvalues>
+      </node>
+      <node id="SOC" label="SOC">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="44" />
+        </attvalues>
+      </node>
+      <node id="SQL" label="SQL">
+        <attvalues>
+          <attvalue for="0" value="0.31" />
+          <attvalue for="1" value="0.01898989898989899" />
+          <attvalue for="2" value="0.03468025226653302" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="Scala" label="Scala">
+        <attvalues>
+          <attvalue for="0" value="0.04" />
+          <attvalue for="1" value="0.00101010101010101" />
+          <attvalue for="2" value="0.008339907304429862" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="Scikit-learn" label="Scikit-learn">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="45" />
+        </attvalues>
+      </node>
+      <node id="Scrum" label="Scrum">
+        <attvalues>
+          <attvalue for="0" value="0.01" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.004254840028004942" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="Selenium" label="Selenium">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="46" />
+        </attvalues>
+      </node>
+      <node id="Snowflake" label="Snowflake">
+        <attvalues>
+          <attvalue for="0" value="0.05" />
+          <attvalue for="1" value="0.005858585858585858" />
+          <attvalue for="2" value="0.010864322695294481" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="Software Architecture" label="Software Architecture">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="47" />
+        </attvalues>
+      </node>
+      <node id="Swift" label="Swift">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="48" />
+        </attvalues>
+      </node>
+      <node id="System Design" label="System Design">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="49" />
+        </attvalues>
+      </node>
+      <node id="Tableau" label="Tableau">
+        <attvalues>
+          <attvalue for="0" value="0.03" />
+          <attvalue for="1" value="0.0024242424242424242" />
+          <attvalue for="2" value="0.010733702178510017" />
+          <attvalue for="3" value="0" />
+        </attvalues>
+      </node>
+      <node id="TensorFlow" label="TensorFlow">
+        <attvalues>
+          <attvalue for="0" value="0.03" />
+          <attvalue for="1" value="0.01818181818181818" />
+          <attvalue for="2" value="0.028235161958770048" />
+          <attvalue for="3" value="25" />
+        </attvalues>
+      </node>
+      <node id="Terraform" label="Terraform">
+        <attvalues>
+          <attvalue for="0" value="0.08" />
+          <attvalue for="1" value="0.0038383838383838384" />
+          <attvalue for="2" value="0.020580242333268956" />
+          <attvalue for="3" value="17" />
+        </attvalues>
+      </node>
+      <node id="TypeScript" label="TypeScript">
+        <attvalues>
+          <attvalue for="0" value="0.07" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.012794378992580529" />
+          <attvalue for="3" value="5" />
+        </attvalues>
+      </node>
+      <node id="Vue.js" label="Vue.js">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="50" />
+        </attvalues>
+      </node>
+      <node id="dbt" label="dbt">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.002457002875143715" />
+          <attvalue for="3" value="51" />
+        </attvalues>
+      </node>
+      <node id="iOS" label="iOS">
+        <attvalues>
+          <attvalue for="0" value="0.01" />
+          <attvalue for="1" value="0.0" />
+          <attvalue for="2" value="0.01638001601607862" />
+          <attvalue for="3" value="1" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="AWS" target="CloudFormation" id="0" weight="9.041557836948899">
+        <attvalues>
+          <attvalue for="4" value="0.005224223680361098" />
+          <attvalue for="5" value="0.11060040957913654" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Terraform" id="1" weight="6.3433453343644794">
+        <attvalues>
+          <attvalue for="4" value="0.016132402724955072" />
+          <attvalue for="5" value="0.157645524134181" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="GCP" id="2" weight="6.1673521619179965">
+        <attvalues>
+          <attvalue for="4" value="0.021273038826430394" />
+          <attvalue for="5" value="0.16214413799406066" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Kubernetes" id="3" weight="5.720999964457771">
+        <attvalues>
+          <attvalue for="4" value="0.02474192335019016" />
+          <attvalue for="5" value="0.17479461741174449" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Docker" id="4" weight="5.6066069340559395">
+        <attvalues>
+          <attvalue for="4" value="0.021105863668658836" />
+          <attvalue for="5" value="0.17836099654601228" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="GitLab" id="5" weight="5.232241021548285">
+        <attvalues>
+          <attvalue for="4" value="0.0057257491536757636" />
+          <attvalue for="5" value="0.19112269405817386" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="PostgreSQL" id="6" weight="5.119291572566267">
+        <attvalues>
+          <attvalue for="4" value="0.010532034939607974" />
+          <attvalue for="5" value="0.19533952810167962" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Scala" id="7" weight="4.876977268943026">
+        <attvalues>
+          <attvalue for="4" value="0.005934718100890208" />
+          <attvalue for="5" value="0.20504504016618622" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="CI/CD" id="8" weight="4.810886203292665">
+        <attvalues>
+          <attvalue for="4" value="0.02449116061353283" />
+          <attvalue for="5" value="0.20786191103742596" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Snowflake" id="9" weight="4.79893700145828">
+        <attvalues>
+          <attvalue for="4" value="0.008024407573034647" />
+          <attvalue for="5" value="0.20837948064250986" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Kafka" id="10" weight="4.773942537909019">
+        <attvalues>
+          <attvalue for="4" value="0.009570777782421533" />
+          <attvalue for="5" value="0.2094704726877586" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Node.js" id="11" weight="4.717778508051265">
+        <attvalues>
+          <attvalue for="4" value="0.008776695783006645" />
+          <attvalue for="5" value="0.2119641687911843" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="MongoDB" id="12" weight="4.700497268095033">
+        <attvalues>
+          <attvalue for="4" value="0.005349605048689764" />
+          <attvalue for="5" value="0.21274344882350485" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Ansible" id="13" weight="4.697120474080597">
+        <attvalues>
+          <attvalue for="4" value="0.0089438709407782" />
+          <attvalue for="5" value="0.21289639163358645" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Microservices" id="14" weight="4.604882178219154">
+        <attvalues>
+          <attvalue for="4" value="0.011953023780666193" />
+          <attvalue for="5" value="0.217160822209512" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Jenkins" id="15" weight="4.542945318332776">
+        <attvalues>
+          <attvalue for="4" value="0.012329167885652192" />
+          <attvalue for="5" value="0.2201215136718819" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Azure" id="16" weight="4.385898021488735">
+        <attvalues>
+          <attvalue for="4" value="0.04605675596606344" />
+          <attvalue for="5" value="0.2280034773039623" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="MySQL" id="17" weight="4.1266282954806774">
+        <attvalues>
+          <attvalue for="4" value="0.0063944497847619845" />
+          <attvalue for="5" value="0.24232858605054422" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="GitHub" id="18" weight="3.884253246753247">
+        <attvalues>
+          <attvalue for="4" value="0.0074810883102770925" />
+          <attvalue for="5" value="0.2574497429681949" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="TypeScript" id="19" weight="3.8801907385744534">
+        <attvalues>
+          <attvalue for="4" value="0.007439294520834204" />
+          <attvalue for="5" value="0.2577192894304446" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="DevOps" id="20" weight="3.6945046558515284">
+        <attvalues>
+          <attvalue for="4" value="0.024031428929661054" />
+          <attvalue for="5" value="0.27067228036000807" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Git" id="21" weight="3.293008532892926">
+        <attvalues>
+          <attvalue for="4" value="0.014962176620554185" />
+          <attvalue for="5" value="0.3036736740920299" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Java" id="22" weight="3.264118131657091">
+        <attvalues>
+          <attvalue for="4" value="0.030133322188322816" />
+          <attvalue for="5" value="0.30636146109464835" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Python" id="23" weight="3.2490156873814175">
+        <attvalues>
+          <attvalue for="4" value="0.04568061186107744" />
+          <attvalue for="5" value="0.30778552528503234" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="React" id="24" weight="3.237265755320278">
+        <attvalues>
+          <attvalue for="4" value="0.013206837463952856" />
+          <attvalue for="5" value="0.30890265909017567" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Angular" id="25" weight="3.0622328779350614">
+        <attvalues>
+          <attvalue for="4" value="0.008149788941363314" />
+          <attvalue for="5" value="0.3265590958824544" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="ETL" id="26" weight="2.9144787317068865">
+        <attvalues>
+          <attvalue for="4" value="0.009236427466878422" />
+          <attvalue for="5" value="0.34311452992293495" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="Agile" id="27" weight="2.1534777127404015">
+        <attvalues>
+          <attvalue for="4" value="0.03372758808041125" />
+          <attvalue for="5" value="0.46436514948996294" />
+        </attvalues>
+      </edge>
+      <edge source="AWS" target="SQL" id="28" weight="2.1446950617249856">
+        <attvalues>
+          <attvalue for="4" value="0.03255736197601036" />
+          <attvalue for="5" value="0.46626675178507504" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Scrum" id="29" weight="5.935469705822881">
+        <attvalues>
+          <attvalue for="4" value="0.040916119864588124" />
+          <attvalue for="5" value="0.16847866294709057" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Jira" id="30" weight="3.879576326198884">
+        <attvalues>
+          <attvalue for="4" value="0.02344631587746061" />
+          <attvalue for="5" value="0.25776010469158006" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Microservices" id="31" weight="3.5748060331216527">
+        <attvalues>
+          <attvalue for="4" value="0.013248631253395746" />
+          <attvalue for="5" value="0.2797354571785712" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Angular" id="32" weight="3.5086093561530993">
+        <attvalues>
+          <attvalue for="4" value="0.013332218832281523" />
+          <attvalue for="5" value="0.2850132056583288" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Git" id="33" weight="3.2792032986857174">
+        <attvalues>
+          <attvalue for="4" value="0.021273038826430394" />
+          <attvalue for="5" value="0.30495212065711" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Jenkins" id="34" weight="3.268126453776664">
+        <attvalues>
+          <attvalue for="4" value="0.012663518201195302" />
+          <attvalue for="5" value="0.30598571204134245" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Node.js" id="35" weight="3.115474303751685">
+        <attvalues>
+          <attvalue for="4" value="0.00827517030969198" />
+          <attvalue for="5" value="0.3209784137188325" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="CI/CD" id="36" weight="3.036002474277939">
+        <attvalues>
+          <attvalue for="4" value="0.02206712082584528" />
+          <attvalue for="5" value="0.32938049572500194" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="DevOps" id="37" weight="3.006114832154327">
+        <attvalues>
+          <attvalue for="4" value="0.02791825134784971" />
+          <attvalue for="5" value="0.3326552895796571" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="GitHub" id="38" weight="2.9636700289648865">
+        <attvalues>
+          <attvalue for="4" value="0.008149788941363314" />
+          <attvalue for="5" value="0.33741947997809574" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="JavaScript" id="39" weight="2.929128420235692">
+        <attvalues>
+          <attvalue for="4" value="0.026580850085677267" />
+          <attvalue for="5" value="0.3413984832797243" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="CSS" id="40" weight="2.8984701876358154">
+        <attvalues>
+          <attvalue for="4" value="0.012245580306766415" />
+          <attvalue for="5" value="0.3450095861830017" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="TypeScript" id="41" weight="2.885596529782461">
+        <attvalues>
+          <attvalue for="4" value="0.007899026204705981" />
+          <attvalue for="5" value="0.346548794912568" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="React" id="42" weight="2.798315048808047">
+        <attvalues>
+          <attvalue for="4" value="0.016299577882726627" />
+          <attvalue for="5" value="0.3573579037949833" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Docker" id="43" weight="2.7759885995814213">
+        <attvalues>
+          <attvalue for="4" value="0.014920382831111297" />
+          <attvalue for="5" value="0.3602320269437653" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Java" id="44" weight="2.7554409606570474">
+        <attvalues>
+          <attvalue for="4" value="0.03631880302587036" />
+          <attvalue for="5" value="0.36291831843914574" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="C#" id="45" weight="2.7488477931375503">
+        <attvalues>
+          <attvalue for="4" value="0.014293475989467966" />
+          <attvalue for="5" value="0.36378878543092935" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="HTML" id="46" weight="2.662094850809668">
+        <attvalues>
+          <attvalue for="4" value="0.012161992727880638" />
+          <attvalue for="5" value="0.37564401572538003" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Kafka" id="47" weight="2.642779992237863">
+        <attvalues>
+          <attvalue for="4" value="0.007564675889162871" />
+          <attvalue for="5" value="0.3783894243702126" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="MySQL" id="48" weight="2.6068961923619858">
+        <attvalues>
+          <attvalue for="4" value="0.005767542943118652" />
+          <attvalue for="5" value="0.38359793647707435" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Kubernetes" id="49" weight="2.524641986679732">
+        <attvalues>
+          <attvalue for="4" value="0.015589083462197518" />
+          <attvalue for="5" value="0.39609576537033836" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="PostgreSQL" id="50" weight="2.233827884352366">
+        <attvalues>
+          <attvalue for="4" value="0.006561624942533539" />
+          <attvalue for="5" value="0.44766206340463927" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="Azure" id="51" weight="2.1603263750430766">
+        <attvalues>
+          <attvalue for="4" value="0.03239018681823881" />
+          <attvalue for="5" value="0.46289302003270694" />
+        </attvalues>
+      </edge>
+      <edge source="Agile" target="GCP" id="52" weight="2.036727548214838">
+        <attvalues>
+          <attvalue for="4" value="0.01003050946629331" />
+          <attvalue for="5" value="0.49098368649085417" />
+        </attvalues>
+      </edge>
+      <edge source="Airflow" target="Python" id="53" weight="6.241265861128874">
+        <attvalues>
+          <attvalue for="4" value="0.0051824298909182095" />
+          <attvalue for="5" value="0.1602239068564734" />
+        </attvalues>
+      </edge>
+      <edge source="Android" target="iOS" id="54" weight="35.797519430051814">
+        <attvalues>
+          <attvalue for="4" value="0.00965436536130731" />
+          <attvalue for="5" value="0.027934896493428694" />
+        </attvalues>
+      </edge>
+      <edge source="Angular" target="React" id="55" weight="12.28744952846171">
+        <attvalues>
+          <attvalue for="4" value="0.012161992727880638" />
+          <attvalue for="5" value="0.08138385412559997" />
+        </attvalues>
+      </edge>
+      <edge source="Angular" target="JavaScript" id="56" weight="8.618767670726402">
+        <attvalues>
+          <attvalue for="4" value="0.013290425042838633" />
+          <attvalue for="5" value="0.11602586798997895" />
+        </attvalues>
+      </edge>
+      <edge source="Angular" target="Java" id="57" weight="5.29939669586484">
+        <attvalues>
+          <attvalue for="4" value="0.011869436201780416" />
+          <attvalue for="5" value="0.18870072526940807" />
+        </attvalues>
+      </edge>
+      <edge source="Angular" target="Azure" id="58" weight="3.231622688181479">
+        <attvalues>
+          <attvalue for="4" value="0.008233376520249091" />
+          <attvalue for="5" value="0.30944206564001037" />
+        </attvalues>
+      </edge>
+      <edge source="Angular" target="SQL" id="59" weight="2.78017200494749">
+        <attvalues>
+          <attvalue for="4" value="0.010239478413507752" />
+          <attvalue for="5" value="0.3596899753757816" />
+        </attvalues>
+      </edge>
+      <edge source="Ansible" target="Terraform" id="60" weight="19.78650760678181">
+        <attvalues>
+          <attvalue for="4" value="0.008734901993563757" />
+          <attvalue for="5" value="0.05053948983181098" />
+        </attvalues>
+      </edge>
+      <edge source="Ansible" target="Jenkins" id="61" weight="13.751149425287357">
+        <attvalues>
+          <attvalue for="4" value="0.006478037363647762" />
+          <attvalue for="5" value="0.07272119363062649" />
+        </attvalues>
+      </edge>
+      <edge source="Ansible" target="Kubernetes" id="62" weight="10.410789241007029">
+        <attvalues>
+          <attvalue for="4" value="0.007815438625820204" />
+          <attvalue for="5" value="0.0960541969345708" />
+        </attvalues>
+      </edge>
+      <edge source="Ansible" target="Docker" id="63" weight="10.23341352579524">
+        <attvalues>
+          <attvalue for="4" value="0.0066870063108622054" />
+          <attvalue for="5" value="0.09771910394115435" />
+        </attvalues>
+      </edge>
+      <edge source="Ansible" target="Linux" id="64" weight="8.404576262801168">
+        <attvalues>
+          <attvalue for="4" value="0.008902077151335312" />
+          <attvalue for="5" value="0.11898279802945226" />
+        </attvalues>
+      </edge>
+      <edge source="Ansible" target="CI/CD" id="65" weight="8.040224943418231">
+        <attvalues>
+          <attvalue for="4" value="0.007104944205291093" />
+          <attvalue for="5" value="0.12437462969473324" />
+        </attvalues>
+      </edge>
+      <edge source="Ansible" target="DevOps" id="66" weight="7.440056620411194">
+        <attvalues>
+          <attvalue for="4" value="0.008400551678020646" />
+          <attvalue for="5" value="0.13440757927252608" />
+        </attvalues>
+      </edge>
+      <edge source="Ansible" target="Python" id="67" weight="4.6065494338758395">
+        <attvalues>
+          <attvalue for="4" value="0.011242529360137084" />
+          <attvalue for="5" value="0.21708222485276232" />
+        </attvalues>
+      </edge>
+      <edge source="Ansible" target="Azure" id="68" weight="4.356345795422422">
+        <attvalues>
+          <attvalue for="4" value="0.007940819994148869" />
+          <attvalue for="5" value="0.2295501888419381" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Databricks" id="69" weight="6.5111579510330575">
+        <attvalues>
+          <attvalue for="4" value="0.00723032557361976" />
+          <attvalue for="5" value="0.15358251289869884" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="GCP" id="70" weight="6.050059986923485">
+        <attvalues>
+          <attvalue for="4" value="0.01997743135370084" />
+          <attvalue for="5" value="0.16528761733956127" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Terraform" id="71" weight="4.9782862767690785">
+        <attvalues>
+          <attvalue for="4" value="0.012120198938437748" />
+          <attvalue for="5" value="0.2008723372672338" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="DevOps" id="72" weight="4.832498063066879">
+        <attvalues>
+          <attvalue for="4" value="0.030091528398879925" />
+          <attvalue for="5" value="0.20693231263612005" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Kubernetes" id="73" weight="4.613359058177075">
+        <attvalues>
+          <attvalue for="4" value="0.019099761775400174" />
+          <attvalue for="5" value="0.21676179707441642" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Docker" id="74" weight="4.349014124102097">
+        <attvalues>
+          <attvalue for="4" value="0.015672671041083296" />
+          <attvalue for="5" value="0.22993717000320418" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Snowflake" id="75" weight="4.0991545342845725">
+        <attvalues>
+          <attvalue for="4" value="0.006561624942533539" />
+          <attvalue for="5" value="0.24395274480046664" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="CI/CD" id="76" weight="4.039235680387034">
+        <attvalues>
+          <attvalue for="4" value="0.019684874827600618" />
+          <attvalue for="5" value="0.24757159005492377" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Microservices" id="77" weight="3.935674434330774">
+        <attvalues>
+          <attvalue for="4" value="0.009779746729635976" />
+          <attvalue for="5" value="0.25408605734179357" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="C#" id="78" weight="3.704189145316959">
+        <attvalues>
+          <attvalue for="4" value="0.012914280937852634" />
+          <attvalue for="5" value="0.26996461594415483" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Jenkins" id="79" weight="3.571242049778806">
+        <attvalues>
+          <attvalue for="4" value="0.009278221256321311" />
+          <attvalue for="5" value="0.2800146240610987" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="ETL" id="80" weight="3.430194786501742">
+        <attvalues>
+          <attvalue for="4" value="0.010406653571279309" />
+          <attvalue for="5" value="0.291528633865088" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Git" id="81" weight="3.391839968644611">
+        <attvalues>
+          <attvalue for="4" value="0.014753207673339742" />
+          <attvalue for="5" value="0.2948252303305462" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Power BI" id="82" weight="3.318111632116495">
+        <attvalues>
+          <attvalue for="4" value="0.007146737994733983" />
+          <attvalue for="5" value="0.30137623771329797" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="GitHub" id="83" weight="3.3094679601349046">
+        <attvalues>
+          <attvalue for="4" value="0.006101893258661763" />
+          <attvalue for="5" value="0.30216337249544994" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Kafka" id="84" weight="3.179401533754057">
+        <attvalues>
+          <attvalue for="4" value="0.006101893258661763" />
+          <attvalue for="5" value="0.3145246013702638" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="SQL" id="85" weight="2.5049385004228504">
+        <attvalues>
+          <attvalue for="4" value="0.036402390604756134" />
+          <attvalue for="5" value="0.3992113977373869" />
+        </attvalues>
+      </edge>
+      <edge source="Azure" target="Python" id="86" weight="2.4841193170462788">
+        <attvalues>
+          <attvalue for="4" value="0.03343503155431103" />
+          <attvalue for="5" value="0.40255715300706313" />
+        </attvalues>
+      </edge>
+      <edge source="C#" target="JavaScript" id="87" weight="5.9616270330048735">
+        <attvalues>
+          <attvalue for="4" value="0.012579930622309525" />
+          <attvalue for="5" value="0.16773944335393356" />
+        </attvalues>
+      </edge>
+      <edge source="C#" target="SQL" id="88" weight="3.847723139029368">
+        <attvalues>
+          <attvalue for="4" value="0.019392318301500396" />
+          <attvalue for="5" value="0.2598939590680273" />
+        </attvalues>
+      </edge>
+      <edge source="C#" target="Java" id="89" weight="3.572643113761535">
+        <attvalues>
+          <attvalue for="4" value="0.010949972834036863" />
+          <attvalue for="5" value="0.2799048122517696" />
+        </attvalues>
+      </edge>
+      <edge source="C#" target="Python" id="90" weight="2.2741709275313724">
+        <attvalues>
+          <attvalue for="4" value="0.010615622518493751" />
+          <attvalue for="5" value="0.4397206858525391" />
+        </attvalues>
+      </edge>
+      <edge source="C++" target="Linux" id="91" weight="5.218442724181606">
+        <attvalues>
+          <attvalue for="4" value="0.010406653571279309" />
+          <attvalue for="5" value="0.19162804937306796" />
+        </attvalues>
+      </edge>
+      <edge source="C++" target="Java" id="92" weight="4.820665662770926">
+        <attvalues>
+          <attvalue for="4" value="0.014544238726125298" />
+          <attvalue for="5" value="0.20744023127818378" />
+        </attvalues>
+      </edge>
+      <edge source="C++" target="Python" id="93" weight="4.193047059485415">
+        <attvalues>
+          <attvalue for="4" value="0.01926693693317173" />
+          <attvalue for="5" value="0.238490049315765" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="GitLab" id="94" weight="12.17952192605331">
+        <attvalues>
+          <attvalue for="4" value="0.00618548083754754" />
+          <attvalue for="5" value="0.08210502892243186" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="Jenkins" id="95" weight="9.789012010096247">
+        <attvalues>
+          <attvalue for="4" value="0.012329167885652192" />
+          <attvalue for="5" value="0.10215535530742166" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="Terraform" id="96" weight="9.45461097553215">
+        <attvalues>
+          <attvalue for="4" value="0.011158941781251305" />
+          <attvalue for="5" value="0.10576849778250293" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="Docker" id="97" weight="7.894488991981444">
+        <attvalues>
+          <attvalue for="4" value="0.0137919505161533" />
+          <attvalue for="5" value="0.12667064340905607" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="Kubernetes" id="98" weight="7.62136349869979">
+        <attvalues>
+          <attvalue for="4" value="0.015296526936097296" />
+          <attvalue for="5" value="0.13121011747708933" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="GitHub" id="99" weight="7.4345208317048375">
+        <attvalues>
+          <attvalue for="4" value="0.006645212521419317" />
+          <attvalue for="5" value="0.13450765996047204" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="DevOps" id="100" weight="7.3516402444599">
+        <attvalues>
+          <attvalue for="4" value="0.022192502194173947" />
+          <attvalue for="5" value="0.1360240662964414" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="Git" id="101" weight="6.56053376673509">
+        <attvalues>
+          <attvalue for="4" value="0.01383374430559619" />
+          <attvalue for="5" value="0.1524266219115368" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="Microservices" id="102" weight="6.453076085427726">
+        <attvalues>
+          <attvalue for="4" value="0.007773644836377314" />
+          <attvalue for="5" value="0.15496485501824322" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="Java" id="103" weight="3.7166950631674345">
+        <attvalues>
+          <attvalue for="4" value="0.015923433777740626" />
+          <attvalue for="5" value="0.269056240289937" />
+        </attvalues>
+      </edge>
+      <edge source="CI/CD" target="Python" id="104" weight="3.125739782779324">
+        <attvalues>
+          <attvalue for="4" value="0.02039536924812973" />
+          <attvalue for="5" value="0.3199242641723768" />
+        </attvalues>
+      </edge>
+      <edge source="CSS" target="HTML" id="105" weight="25.17836472692834">
+        <attvalues>
+          <attvalue for="4" value="0.02173277051030217" />
+          <attvalue for="5" value="0.03971663810757721" />
+        </attvalues>
+      </edge>
+      <edge source="CSS" target="JavaScript" id="106" weight="12.554001214403312">
+        <attvalues>
+          <attvalue for="4" value="0.021523801563087724" />
+          <attvalue for="5" value="0.07965587886455607" />
+        </attvalues>
+      </edge>
+      <edge source="CSS" target="React" id="107" weight="9.26649440028443">
+        <attvalues>
+          <attvalue for="4" value="0.010197684624064864" />
+          <attvalue for="5" value="0.10791567520607422" />
+        </attvalues>
+      </edge>
+      <edge source="CSS" target="Java" id="108" weight="3.7761348237056738">
+        <attvalues>
+          <attvalue for="4" value="0.009403602624649976" />
+          <attvalue for="5" value="0.2648210529248687" />
+        </attvalues>
+      </edge>
+      <edge source="CSS" target="SQL" id="109" weight="2.5311282187779396">
+        <attvalues>
+          <attvalue for="4" value="0.010364859781836419" />
+          <attvalue for="5" value="0.39508073616389633" />
+        </attvalues>
+      </edge>
+      <edge source="Data Warehouse" target="ETL" id="110" weight="16.328618947987838">
+        <attvalues>
+          <attvalue for="4" value="0.006979562836962427" />
+          <attvalue for="5" value="0.06124216647992935" />
+        </attvalues>
+      </edge>
+      <edge source="Data Warehouse" target="SQL" id="111" weight="5.1030810862458456">
+        <attvalues>
+          <attvalue for="4" value="0.010448447360722197" />
+          <attvalue for="5" value="0.1959600451372926" />
+        </attvalues>
+      </edge>
+      <edge source="Data Warehouse" target="Python" id="112" weight="2.9312148599556394">
+        <attvalues>
+          <attvalue for="4" value="0.005558573995904209" />
+          <attvalue for="5" value="0.34115547572487875" />
+        </attvalues>
+      </edge>
+      <edge source="Databricks" target="Python" id="113" weight="4.863097112244179">
+        <attvalues>
+          <attvalue for="4" value="0.00723032557361976" />
+          <attvalue for="5" value="0.20563027571097153" />
+        </attvalues>
+      </edge>
+      <edge source="Databricks" target="SQL" id="114" weight="4.452043481099433">
+        <attvalues>
+          <attvalue for="4" value="0.007146737994733983" />
+          <attvalue for="5" value="0.22461595540236048" />
+        </attvalues>
+      </edge>
+      <edge source="Deep Learning" target="Machine Learning" id="115" weight="19.503640458131276">
+        <attvalues>
+          <attvalue for="4" value="0.007397500731391315" />
+          <attvalue for="5" value="0.05127247921467345" />
+        </attvalues>
+      </edge>
+      <edge source="Deep Learning" target="Python" id="116" weight="5.541956190854344">
+        <attvalues>
+          <attvalue for="4" value="0.006436243574204873" />
+          <attvalue for="5" value="0.18044170064899787" />
+        </attvalues>
+      </edge>
+      <edge source="DevOps" target="Terraform" id="117" weight="8.230946087754209">
+        <attvalues>
+          <attvalue for="4" value="0.01241275546453797" />
+          <attvalue for="5" value="0.12149271655269064" />
+        </attvalues>
+      </edge>
+      <edge source="DevOps" target="Jenkins" id="118" weight="8.102748230799287">
+        <attvalues>
+          <attvalue for="4" value="0.013039662306181301" />
+          <attvalue for="5" value="0.12341491695359712" />
+        </attvalues>
+      </edge>
+      <edge source="DevOps" target="Docker" id="119" weight="6.609151303640177">
+        <attvalues>
+          <attvalue for="4" value="0.014753207673339742" />
+          <attvalue for="5" value="0.15130535738366616" />
+        </attvalues>
+      </edge>
+      <edge source="DevOps" target="Kubernetes" id="120" weight="6.469980955857913">
+        <attvalues>
+          <attvalue for="4" value="0.01659213440882685" />
+          <attvalue for="5" value="0.15455996034958977" />
+        </attvalues>
+      </edge>
+      <edge source="DevOps" target="GitHub" id="121" weight="5.525781536767405">
+        <attvalues>
+          <attvalue for="4" value="0.006310862205876207" />
+          <attvalue for="5" value="0.1809698760883338" />
+        </attvalues>
+      </edge>
+      <edge source="DevOps" target="Git" id="122" weight="5.150034879167672">
+        <attvalues>
+          <attvalue for="4" value="0.013875538095039077" />
+          <attvalue for="5" value="0.19417344221202945" />
+        </attvalues>
+      </edge>
+      <edge source="DevOps" target="Microservices" id="123" weight="4.887505418759461">
+        <attvalues>
+          <attvalue for="4" value="0.007522882099719981" />
+          <attvalue for="5" value="0.2046033537194151" />
+        </attvalues>
+      </edge>
+      <edge source="DevOps" target="Python" id="124" weight="2.6418278779610107">
+        <attvalues>
+          <attvalue for="4" value="0.022025327036402392" />
+          <attvalue for="5" value="0.37852579584852064" />
+        </attvalues>
+      </edge>
+      <edge source="DevOps" target="SQL" id="125" weight="2.1403819345804984">
+        <attvalues>
+          <attvalue for="4" value="0.01926693693317173" />
+          <attvalue for="5" value="0.46720633539452566" />
+        </attvalues>
+      </edge>
+      <edge source="Docker" target="Kubernetes" id="126" weight="16.783367856134074">
+        <attvalues>
+          <attvalue for="4" value="0.024909098507961715" />
+          <attvalue for="5" value="0.059582797003076754" />
+        </attvalues>
+      </edge>
+      <edge source="Docker" target="Jenkins" id="127" weight="10.904465491372843">
+        <attvalues>
+          <attvalue for="4" value="0.010155890834621975" />
+          <attvalue for="5" value="0.09170554951007531" />
+        </attvalues>
+      </edge>
+      <edge source="Docker" target="Terraform" id="128" weight="9.912518512588562">
+        <attvalues>
+          <attvalue for="4" value="0.00865131441467798" />
+          <attvalue for="5" value="0.1008825354252841" />
+        </attvalues>
+      </edge>
+      <edge source="Docker" target="Java" id="129" weight="4.630419464752389">
+        <attvalues>
+          <attvalue for="4" value="0.014669620094453963" />
+          <attvalue for="5" value="0.21596315573830518" />
+        </attvalues>
+      </edge>
+      <edge source="Docker" target="Python" id="130" weight="3.915188681977468">
+        <attvalues>
+          <attvalue for="4" value="0.018890792828185732" />
+          <attvalue for="5" value="0.25541553197761185" />
+        </attvalues>
+      </edge>
+      <edge source="Docker" target="SQL" id="131" weight="2.222237533864435">
+        <attvalues>
+          <attvalue for="4" value="0.011576879675680194" />
+          <attvalue for="5" value="0.44999689941381565" />
+        </attvalues>
+      </edge>
+      <edge source="ETL" target="Snowflake" id="132" weight="11.419846113794797">
+        <attvalues>
+          <attvalue for="4" value="0.00551678020646132" />
+          <attvalue for="5" value="0.08756685423212779" />
+        </attvalues>
+      </edge>
+      <edge source="ETL" target="SQL" id="133" weight="5.19358324252678">
+        <attvalues>
+          <attvalue for="4" value="0.022777615246374387" />
+          <attvalue for="5" value="0.19254529162287584" />
+        </attvalues>
+      </edge>
+      <edge source="ETL" target="Python" id="134" weight="3.44682277440262">
+        <attvalues>
+          <attvalue for="4" value="0.014000919463367744" />
+          <attvalue for="5" value="0.290122256190939" />
+        </attvalues>
+      </edge>
+      <edge source="GCP" target="Kubernetes" id="135" weight="7.529587280873014">
+        <attvalues>
+          <attvalue for="4" value="0.010239478413507752" />
+          <attvalue for="5" value="0.13280940411438535" />
+        </attvalues>
+      </edge>
+      <edge source="GCP" target="Python" id="136" weight="3.308678274996681">
+        <attvalues>
+          <attvalue for="4" value="0.014627826305011075" />
+          <attvalue for="5" value="0.30223549009188666" />
+        </attvalues>
+      </edge>
+      <edge source="GCP" target="SQL" id="137" weight="2.092574092939654">
+        <attvalues>
+          <attvalue for="4" value="0.00998871567685042" />
+          <attvalue for="5" value="0.47788033091588034" />
+        </attvalues>
+      </edge>
+      <edge source="Generative AI" target="Machine Learning" id="138" weight="13.883947444771417">
+        <attvalues>
+          <attvalue for="4" value="0.005266017469803987" />
+          <attvalue for="5" value="0.07202562556346985" />
+        </attvalues>
+      </edge>
+      <edge source="Git" target="Jenkins" id="139" weight="9.889648206849401">
+        <attvalues>
+          <attvalue for="4" value="0.011117147991808417" />
+          <attvalue for="5" value="0.10111583133032145" />
+        </attvalues>
+      </edge>
+      <edge source="Git" target="JavaScript" id="140" weight="5.238877211420564">
+        <attvalues>
+          <attvalue for="4" value="0.0137919505161533" />
+          <attvalue for="5" value="0.19088059514356165" />
+        </attvalues>
+      </edge>
+      <edge source="Git" target="Java" id="141" weight="3.8035888032845744">
+        <attvalues>
+          <attvalue for="4" value="0.014544238726125298" />
+          <attvalue for="5" value="0.26290959715110473" />
+        </attvalues>
+      </edge>
+      <edge source="Git" target="Python" id="142" weight="2.94955963547103">
+        <attvalues>
+          <attvalue for="4" value="0.017177247461027292" />
+          <attvalue for="5" value="0.339033660473966" />
+        </attvalues>
+      </edge>
+      <edge source="Git" target="SQL" id="143" weight="2.751770106206373">
+        <attvalues>
+          <attvalue for="4" value="0.01730262882935596" />
+          <attvalue for="5" value="0.3634024505697583" />
+        </attvalues>
+      </edge>
+      <edge source="GitHub" target="Jenkins" id="144" weight="11.665289589442814">
+        <attvalues>
+          <attvalue for="4" value="0.005558573995904209" />
+          <attvalue for="5" value="0.08572440421067716" />
+        </attvalues>
+      </edge>
+      <edge source="GitHub" target="Java" id="145" weight="3.661401353506616">
+        <attvalues>
+          <attvalue for="4" value="0.005934718100890208" />
+          <attvalue for="5" value="0.2731194707846696" />
+        </attvalues>
+      </edge>
+      <edge source="GitHub" target="Python" id="146" weight="2.945840880787954">
+        <attvalues>
+          <attvalue for="4" value="0.007272119363062649" />
+          <attvalue for="5" value="0.33946164795313716" />
+        </attvalues>
+      </edge>
+      <edge source="GitHub" target="SQL" id="147" weight="2.2893349585823635">
+        <attvalues>
+          <attvalue for="4" value="0.006101893258661763" />
+          <attvalue for="5" value="0.4368080766211839" />
+        </attvalues>
+      </edge>
+      <edge source="GitLab" target="Python" id="148" weight="4.141784557907845">
+        <attvalues>
+          <attvalue for="4" value="0.005809336732561541" />
+          <attvalue for="5" value="0.241441819587336" />
+        </attvalues>
+      </edge>
+      <edge source="HTML" target="JavaScript" id="149" weight="11.879957076045873">
+        <attvalues>
+          <attvalue for="4" value="0.022025327036402392" />
+          <attvalue for="5" value="0.08417538831149045" />
+        </attvalues>
+      </edge>
+      <edge source="HTML" target="Java" id="150" weight="3.631701540982267">
+        <attvalues>
+          <attvalue for="4" value="0.009779746729635976" />
+          <attvalue for="5" value="0.27535302356633906" />
+        </attvalues>
+      </edge>
+      <edge source="HTML" target="SQL" id="151" weight="2.7182179220766933">
+        <attvalues>
+          <attvalue for="4" value="0.01203661135955197" />
+          <attvalue for="5" value="0.367888090163135" />
+        </attvalues>
+      </edge>
+      <edge source="Hadoop" target="Python" id="152" weight="4.995381290747931">
+        <attvalues>
+          <attvalue for="4" value="0.007146737994733983" />
+          <attvalue for="5" value="0.20018491918767536" />
+        </attvalues>
+      </edge>
+      <edge source="Hadoop" target="SQL" id="153" weight="4.32901372775177">
+        <attvalues>
+          <attvalue for="4" value="0.0066870063108622054" />
+          <attvalue for="5" value="0.2309994984745267" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="Kafka" id="154" weight="6.935922362261135">
+        <attvalues>
+          <attvalue for="4" value="0.011702261044008861" />
+          <attvalue for="5" value="0.1441769310223358" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="Scala" id="155" weight="6.815274380779871">
+        <attvalues>
+          <attvalue for="4" value="0.006979562836962427" />
+          <attvalue for="5" value="0.14672923555655437" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="Microservices" id="156" weight="6.256115083753319">
+        <attvalues>
+          <attvalue for="4" value="0.013666569147824633" />
+          <attvalue for="5" value="0.1598436068730462" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="Jenkins" id="157" weight="5.4713080652809">
+        <attvalues>
+          <attvalue for="4" value="0.012496343043423747" />
+          <attvalue for="5" value="0.1827716494974332" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="Node.js" id="158" weight="4.7783259420411115">
+        <attvalues>
+          <attvalue for="4" value="0.0074810883102770925" />
+          <attvalue for="5" value="0.20927831465026422" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="Kubernetes" id="159" weight="4.4783634049562036">
+        <attvalues>
+          <attvalue for="4" value="0.016299577882726627" />
+          <attvalue for="5" value="0.22329585823546616" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="JavaScript" id="160" weight="4.3911813074492505">
+        <attvalues>
+          <attvalue for="4" value="0.023488109666903498" />
+          <attvalue for="5" value="0.22772915304216396" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="MySQL" id="161" weight="4.262457372626865">
+        <attvalues>
+          <attvalue for="4" value="0.005558573995904209" />
+          <attvalue for="5" value="0.23460645176698167" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="React" id="162" weight="4.163148126667441">
+        <attvalues>
+          <attvalue for="4" value="0.014293475989467966" />
+          <attvalue for="5" value="0.24020283919142946" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="TypeScript" id="163" weight="3.704022335240792">
+        <attvalues>
+          <attvalue for="4" value="0.005976511890333097" />
+          <attvalue for="5" value="0.2699767737591117" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="PostgreSQL" id="164" weight="3.4759722768681334">
+        <attvalues>
+          <attvalue for="4" value="0.006018305679775985" />
+          <attvalue for="5" value="0.28768929103801844" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="Python" id="165" weight="3.263684015666712">
+        <attvalues>
+          <attvalue for="4" value="0.03861746144522924" />
+          <attvalue for="5" value="0.3064022114885157" />
+        </attvalues>
+      </edge>
+      <edge source="Java" target="SQL" id="166" weight="2.4077444773128622">
+        <attvalues>
+          <attvalue for="4" value="0.030760229029966148" />
+          <attvalue for="5" value="0.4153264640091873" />
+        </attvalues>
+      </edge>
+      <edge source="JavaScript" target="TypeScript" id="167" weight="9.819469602626516">
+        <attvalues>
+          <attvalue for="4" value="0.010908179044593973" />
+          <attvalue for="5" value="0.10183849438594113" />
+        </attvalues>
+      </edge>
+      <edge source="JavaScript" target="Node.js" id="168" weight="8.917857721601036">
+        <attvalues>
+          <attvalue for="4" value="0.00961257157186442" />
+          <attvalue for="5" value="0.11213455419655075" />
+        </attvalues>
+      </edge>
+      <edge source="JavaScript" target="React" id="169" weight="8.380772709537828">
+        <attvalues>
+          <attvalue for="4" value="0.019810256195929285" />
+          <attvalue for="5" value="0.11932073982413809" />
+        </attvalues>
+      </edge>
+      <edge source="JavaScript" target="MySQL" id="170" weight="6.004931829854788">
+        <attvalues>
+          <attvalue for="4" value="0.005391398838132653" />
+          <attvalue for="5" value="0.16652978390666962" />
+        </attvalues>
+      </edge>
+      <edge source="JavaScript" target="SQL" id="171" weight="2.622899329882658">
+        <attvalues>
+          <attvalue for="4" value="0.02307017177247461" />
+          <attvalue for="5" value="0.3812574842682725" />
+        </attvalues>
+      </edge>
+      <edge source="JavaScript" target="Python" id="172" weight="2.3445651036574278">
+        <attvalues>
+          <attvalue for="4" value="0.019099761775400174" />
+          <attvalue for="5" value="0.42651833316125026" />
+        </attvalues>
+      </edge>
+      <edge source="Jenkins" target="Kubernetes" id="173" weight="8.39804264072091">
+        <attvalues>
+          <attvalue for="4" value="0.00898566473022109" />
+          <attvalue for="5" value="0.11907536586574863" />
+        </attvalues>
+      </edge>
+      <edge source="Jenkins" target="Python" id="174" weight="3.364178684770819">
+        <attvalues>
+          <attvalue for="4" value="0.011702261044008861" />
+          <attvalue for="5" value="0.297249371600523" />
+        </attvalues>
+      </edge>
+      <edge source="Jenkins" target="SQL" id="175" weight="2.3702659336979575">
+        <attvalues>
+          <attvalue for="4" value="0.008902077151335312" />
+          <attvalue for="5" value="0.421893588302919" />
+        </attvalues>
+      </edge>
+      <edge source="Kafka" target="Kubernetes" id="176" weight="8.566054664710146">
+        <attvalues>
+          <attvalue for="4" value="0.006770593889747984" />
+          <attvalue for="5" value="0.11673985739546264" />
+        </attvalues>
+      </edge>
+      <edge source="Kafka" target="Python" id="177" weight="3.399331518813184">
+        <attvalues>
+          <attvalue for="4" value="0.008734901993563757" />
+          <attvalue for="5" value="0.29417548552285133" />
+        </attvalues>
+      </edge>
+      <edge source="Kafka" target="SQL" id="178" weight="2.982695184418489">
+        <attvalues>
+          <attvalue for="4" value="0.00827517030969198" />
+          <attvalue for="5" value="0.3352672459539179" />
+        </attvalues>
+      </edge>
+      <edge source="Kubernetes" target="Terraform" id="179" weight="11.58777272188813">
+        <attvalues>
+          <attvalue for="4" value="0.011618673465123082" />
+          <attvalue for="5" value="0.08629786102993728" />
+        </attvalues>
+      </edge>
+      <edge source="Kubernetes" target="Microservices" id="180" weight="7.922793590540107">
+        <attvalues>
+          <attvalue for="4" value="0.008107995151920424" />
+          <attvalue for="5" value="0.1262181058451415" />
+        </attvalues>
+      </edge>
+      <edge source="Kubernetes" target="Python" id="181" weight="3.709546941882919">
+        <attvalues>
+          <attvalue for="4" value="0.020562544405901283" />
+          <attvalue for="5" value="0.26957469892331726" />
+        </attvalues>
+      </edge>
+      <edge source="Kubernetes" target="SQL" id="182" weight="2.0739995867363383">
+        <attvalues>
+          <attvalue for="4" value="0.01241275546453797" />
+          <attvalue for="5" value="0.48216017322048155" />
+        </attvalues>
+      </edge>
+      <edge source="LLM" target="Machine Learning" id="183" weight="13.550104295462912">
+        <attvalues>
+          <attvalue for="4" value="0.005015254733146655" />
+          <attvalue for="5" value="0.0738001699614104" />
+        </attvalues>
+      </edge>
+      <edge source="LLM" target="Python" id="184" weight="4.867828563678286">
+        <attvalues>
+          <attvalue for="4" value="0.00551678020646132" />
+          <attvalue for="5" value="0.20543040637494603" />
+        </attvalues>
+      </edge>
+      <edge source="Linux" target="Python" id="185" weight="3.0513079985206124">
+        <attvalues>
+          <attvalue for="4" value="0.0238642537718895" />
+          <attvalue for="5" value="0.3277283055282643" />
+        </attvalues>
+      </edge>
+      <edge source="Machine Learning" target="TensorFlow" id="186" weight="19.733925300714432">
+        <attvalues>
+          <attvalue for="4" value="0.006436243574204873" />
+          <attvalue for="5" value="0.050674155534773245" />
+        </attvalues>
+      </edge>
+      <edge source="Machine Learning" target="PyTorch" id="187" weight="18.770187877343503">
+        <attvalues>
+          <attvalue for="4" value="0.006603418731976428" />
+          <attvalue for="5" value="0.053275971798185724" />
+        </attvalues>
+      </edge>
+      <edge source="Machine Learning" target="NLP" id="188" weight="16.249133182044424">
+        <attvalues>
+          <attvalue for="4" value="0.006728800100305095" />
+          <attvalue for="5" value="0.0615417443377852" />
+        </attvalues>
+      </edge>
+      <edge source="Machine Learning" target="Python" id="189" weight="4.395698269240587">
+        <attvalues>
+          <attvalue for="4" value="0.02587035566514816" />
+          <attvalue for="5" value="0.22749514155637504" />
+        </attvalues>
+      </edge>
+      <edge source="Microservices" target="SQL" id="190" weight="2.582899105480899">
+        <attvalues>
+          <attvalue for="4" value="0.009278221256321311" />
+          <attvalue for="5" value="0.38716185153264604" />
+        </attvalues>
+      </edge>
+      <edge source="Microservices" target="Python" id="191" weight="2.4747096155017334">
+        <attvalues>
+          <attvalue for="4" value="0.008233376520249091" />
+          <attvalue for="5" value="0.4040878144797024" />
+        </attvalues>
+      </edge>
+      <edge source="MongoDB" target="SQL" id="192" weight="3.9273312039748025">
+        <attvalues>
+          <attvalue for="4" value="0.00618548083754754" />
+          <attvalue for="5" value="0.25462583827610785" />
+        </attvalues>
+      </edge>
+      <edge source="MySQL" target="PostgreSQL" id="193" weight="19.270453179468685">
+        <attvalues>
+          <attvalue for="4" value="0.0056003677853470974" />
+          <attvalue for="5" value="0.051892915578416694" />
+        </attvalues>
+      </edge>
+      <edge source="MySQL" target="Oracle" id="194" weight="6.618000199508485">
+        <attvalues>
+          <attvalue for="4" value="0.005098842312032432" />
+          <attvalue for="5" value="0.15110304772645208" />
+        </attvalues>
+      </edge>
+      <edge source="MySQL" target="SQL" id="195" weight="3.703049348685968">
+        <attvalues>
+          <attvalue for="4" value="0.007940819994148869" />
+          <attvalue for="5" value="0.2700477109101588" />
+        </attvalues>
+      </edge>
+      <edge source="MySQL" target="Python" id="196" weight="3.093333790657914">
+        <attvalues>
+          <attvalue for="4" value="0.0061436870481046514" />
+          <attvalue for="5" value="0.3232758142752232" />
+        </attvalues>
+      </edge>
+      <edge source="NLP" target="Python" id="197" weight="5.174923406693924">
+        <attvalues>
+          <attvalue for="4" value="0.006561624942533539" />
+          <attvalue for="5" value="0.19323957504500822" />
+        </attvalues>
+      </edge>
+      <edge source="Node.js" target="React" id="198" weight="14.618364049482452">
+        <attvalues>
+          <attvalue for="4" value="0.010114097045179087" />
+          <attvalue for="5" value="0.06840710743110848" />
+        </attvalues>
+      </edge>
+      <edge source="Node.js" target="Python" id="199" weight="2.769369276976045">
+        <attvalues>
+          <attvalue for="4" value="0.006603418731976428" />
+          <attvalue for="5" value="0.3610930504334652" />
+        </attvalues>
+      </edge>
+      <edge source="Oracle" target="SQL" id="200" weight="3.765303874358732">
+        <attvalues>
+          <attvalue for="4" value="0.028419776821164373" />
+          <attvalue for="5" value="0.2655828143937811" />
+        </attvalues>
+      </edge>
+      <edge source="PostgreSQL" target="SQL" id="201" weight="3.816670347738595">
+        <attvalues>
+          <attvalue for="4" value="0.010866385255151085" />
+          <attvalue for="5" value="0.26200848092435003" />
+        </attvalues>
+      </edge>
+      <edge source="PostgreSQL" target="Python" id="202" weight="3.4393358681539965">
+        <attvalues>
+          <attvalue for="4" value="0.009069252309106867" />
+          <attvalue for="5" value="0.2907538078090444" />
+        </attvalues>
+      </edge>
+      <edge source="Power BI" target="Tableau" id="203" weight="16.17365957768033">
+        <attvalues>
+          <attvalue for="4" value="0.008233376520249091" />
+          <attvalue for="5" value="0.06182892592719098" />
+        </attvalues>
+      </edge>
+      <edge source="Power BI" target="SQL" id="204" weight="4.523514040544119">
+        <attvalues>
+          <attvalue for="4" value="0.014084507042253521" />
+          <attvalue for="5" value="0.22106707109495635" />
+        </attvalues>
+      </edge>
+      <edge source="Power BI" target="Python" id="205" weight="2.4782533640870086">
+        <attvalues>
+          <attvalue for="4" value="0.007146737994733983" />
+          <attvalue for="5" value="0.4035099939704515" />
+        </attvalues>
+      </edge>
+      <edge source="PyTorch" target="TensorFlow" id="206" weight="100.81601123595506">
+        <attvalues>
+          <attvalue for="4" value="0.006018305679775985" />
+          <attvalue for="5" value="0.009919059361112271" />
+        </attvalues>
+      </edge>
+      <edge source="PyTorch" target="Python" id="207" weight="6.59569258509755">
+        <attvalues>
+          <attvalue for="4" value="0.007104944205291093" />
+          <attvalue for="5" value="0.1516141007328664" />
+        </attvalues>
+      </edge>
+      <edge source="Python" target="TensorFlow" id="208" weight="6.612258105139434">
+        <attvalues>
+          <attvalue for="4" value="0.006603418731976428" />
+          <attvalue for="5" value="0.15123426582860422" />
+        </attvalues>
+      </edge>
+      <edge source="Python" target="Scala" id="209" weight="6.002275639015562">
+        <attvalues>
+          <attvalue for="4" value="0.009361808835207088" />
+          <attvalue for="5" value="0.1666034784373899" />
+        </attvalues>
+      </edge>
+      <edge source="Python" target="Terraform" id="210" weight="4.179787286488062">
+        <attvalues>
+          <attvalue for="4" value="0.013624775358381745" />
+          <attvalue for="5" value="0.23924662463869528" />
+        </attvalues>
+      </edge>
+      <edge source="Python" target="Snowflake" id="211" weight="3.7831283863522254">
+        <attvalues>
+          <attvalue for="4" value="0.008107995151920424" />
+          <attvalue for="5" value="0.2643314997205849" />
+        </attvalues>
+      </edge>
+      <edge source="Python" target="Tableau" id="212" weight="3.507849203054682">
+        <attvalues>
+          <attvalue for="4" value="0.011158941781251305" />
+          <attvalue for="5" value="0.2850749681968046" />
+        </attvalues>
+      </edge>
+      <edge source="Python" target="SQL" id="213" weight="2.680699970267207">
+        <attvalues>
+          <attvalue for="4" value="0.052158649224725205" />
+          <attvalue for="5" value="0.37303689748626434" />
+        </attvalues>
+      </edge>
+      <edge source="Python" target="TypeScript" id="214" weight="2.330017428933736">
+        <attvalues>
+          <attvalue for="4" value="0.0057257491536757636" />
+          <attvalue for="5" value="0.4291813389814945" />
+        </attvalues>
+      </edge>
+      <edge source="React" target="TypeScript" id="215" weight="13.598349893193799">
+        <attvalues>
+          <attvalue for="4" value="0.009696159150750198" />
+          <attvalue for="5" value="0.07353833427249262" />
+        </attvalues>
+      </edge>
+      <edge source="SQL" target="Tableau" id="216" weight="4.988959272888531">
+        <attvalues>
+          <attvalue for="4" value="0.0171354536715844" />
+          <attvalue for="5" value="0.20044260642380737" />
+        </attvalues>
+      </edge>
+      <edge source="SQL" target="Snowflake" id="217" weight="4.894576139664366">
+        <attvalues>
+          <attvalue for="4" value="0.011326116939022862" />
+          <attvalue for="5" value="0.20430778303687244" />
+        </attvalues>
+      </edge>
+      <edge source="SQL" target="Scala" id="218" weight="4.070129363637118">
+        <attvalues>
+          <attvalue for="4" value="0.006854181468633761" />
+          <attvalue for="5" value="0.2456924364454076" />
+        </attvalues>
+      </edge>
+      <edge source="SQL" target="TypeScript" id="219" weight="2.2682845902260986">
+        <attvalues>
+          <attvalue for="4" value="0.006018305679775985" />
+          <attvalue for="5" value="0.4408617879383123" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

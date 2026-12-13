@@ -261,3 +261,30 @@ def psi_label(value):
     if value < 0.25:
         return "moderate"
     return "major"
+
+
+# Part 2: PCA from scratch using SVD
+def pca_svd(X, n_components=2):
+    X = np.asarray(X, dtype=float)
+
+    # Center the data
+    X_centered = X - X.mean(axis=0)
+
+    # Singular Value Decomposition
+    U, S, Vt = np.linalg.svd(
+        X_centered,
+        full_matrices=False
+    )
+
+    # Select principal components
+    components = Vt[:n_components]
+
+    # Transform the original data
+    transformed = X_centered @ components.T
+
+    # Explained variance ratio
+    variance = S**2 / (len(X) - 1)
+    ratio = variance / variance.sum()
+
+    return transformed, ratio[:n_components]
+

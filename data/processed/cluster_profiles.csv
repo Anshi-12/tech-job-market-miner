@@ -1,0 +1,9 @@
+cluster,cluster_name,postings,percentage,salary_count,salary_coverage,median_salary,mean_salary,salary_q25,salary_q75,top_skills
+0,Security & Networking,1710,7.146737994733983,559,32.69005847953216,120200.0,120718.62456171734,78200.0,154121.0,"Cybersecurity, AWS, Azure, Python, Linux, Agile, SIEM, SOC, Penetration Testing, Java"
+1,Scientific & Clinical Research,2021,8.446524846407824,593,29.341909945571498,85500.0,98486.42881956155,59280.0,124800.0,"Python, SQL, GCP, Agile, Machine Learning, AWS, C++, Java, Linux, Azure"
+2,Software Engineering & DevOps,5065,21.168554352823172,1307,25.804540967423495,135200.0,144170.1222876817,114400.0,165000.0,"Agile, Java, Python, AWS, SQL, Azure, DevOps, JavaScript, CI/CD, Linux"
+3,Technology & Product Design,3158,13.198478706064279,1090,34.51551614946168,130000.0,134934.60910091744,84967.375,171200.0,"Agile, Python, SQL, AWS, Java, JavaScript, Azure, Machine Learning, React, HTML"
+4,IT Support & Field Services,2963,12.383499811927948,916,30.914613567330406,62400.0,71761.8457860262,46954.5,87406.25,"Linux, iOS, Android, SQL, Azure, Python, Agile, AWS, Oracle, Jira"
+5,Business & Project Management,3738,15.622518493751828,1054,28.196896736222577,115000.0,120985.66429791272,89953.25,145000.0,"Agile, SQL, Scrum, Jira, Oracle, Azure, AWS, DevOps, Java, Python"
+6,Electrical & Industrial Engineering,3029,12.659338822251012,715,23.605150214592275,107506.5,112946.60155244755,85000.0,138822.0,"Python, Agile, System Design, C++, Linux, Machine Learning, SQL, AWS, Git, Java"
+7,Data Science & Analytics,2243,9.374346972039955,694,30.940704413731606,126690.0,134204.0833429395,98850.0,160744.0,"SQL, Python, ETL, Azure, AWS, Agile, Tableau, Machine Learning, Power BI, Oracle"

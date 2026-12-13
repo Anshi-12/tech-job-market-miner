@@ -1,0 +1,82 @@
+name: Cloud Model Training and Evaluation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  train-and-evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      TOKENIZERS_PARALLELISM: "false"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install pytest kagglehub
+
+      - name: Run automated tests
+        run: python -m pytest tests -q
+
+      - name: Download fraud dataset
+        run: |
+          python - <<'PY'
+          import kagglehub
+          import shutil
+          from pathlib import Path
+
+          folder = Path(kagglehub.dataset_download(
+              "shivamb/real-or-fake-fake-jobposting-prediction"
+          ))
+          target = Path("data/raw/fake_job_postings.csv")
+          target.parent.mkdir(parents=True, exist_ok=True)
+          shutil.copy2(
+              next(folder.rglob("fake_job_postings.csv")),
+              target
+          )
+          PY
+
+      - name: Train and evaluate predictive models
+        run: python -u src/export_models.py
+
+      - name: Export evaluation metrics
+        run: |
+          python - <<'PY'
+          import joblib
+          import json
+          from pathlib import Path
+
+          results = {}
+
+          for name in ["fraud", "salary"]:
+              bundle = joblib.load(f"models/{name}.joblib")
+              results[name] = bundle["metrics"]
+
+          Path("cloud_metrics.json").write_text(
+              json.dumps(results, indent=2)
+          )
+          print(json.dumps(results, indent=2))
+          PY
+
+      - name: Save evaluation artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloud-evaluation-metrics
+          path: cloud_metrics.json

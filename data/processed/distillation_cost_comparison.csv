@@ -1,0 +1,4 @@
+method,API calls,input_tokens,output_tokens,API cost
+Keyword extraction,None,0,0,$0; local compute not priced
+Distilled student,None at inference,0,0,$0 at inference; teacher labeling and local training separate
+Gemini teacher,Remote inference,77547,4255,Free tier if eligible; paid cost = input tokens * input rate / 1M + output tokens * output rate / 1M; actual billing unverified
