@@ -1,0 +1,8 @@
+{
+  "method": "sentence-transformers",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dim": 384,
+  "device": "cpu",
+  "normalized": true,
+  "seconds": 386.6
+}
