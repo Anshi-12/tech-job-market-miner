@@ -1,5 +1,82 @@
 # Tech Job-Market Miner
 
+## Integrated Application
+
+The integrated Streamlit application provides:
+
+- Market overview and technical skill analysis
+- Association rules and skill networks
+- Job role clustering and demand forecasting
+- FAISS and Gemini career analysis
+- Conversational career chat
+- Salary prediction with 90% conformal intervals
+- Calibrated fraudulent-posting detection
+- Local linear SHAP explanations
+- Model evaluation and methodology dashboards
+
+### Installation and Launch
+
+Use Python 3.12.
+
+    python3.12 -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+
+Set GEMINI_API_KEY as an environment variable
+to enable generative career recommendations.
+
+    python -m streamlit run app/main.py
+
+Open http://localhost:8501.
+
+### Dataset Compatibility
+
+Part 2 uses 23,927 postings and 384-dimensional
+MiniLM embeddings. Part 3 salary modeling uses
+10,189 postings from a separate validated snapshot.
+
+These snapshots are intentionally separated to
+preserve the original experimental results.
+
+The hosted runtime package excludes full job
+descriptions and replaces company names.
+
+### Retraining Predictive Models
+
+Download the EMSCAD dataset into:
+
+    data/raw/fake_job_postings.csv
+
+Preserve the frozen evaluation indices and the
+original Part 3 salary dataset, then run:
+
+    python src/export_models.py
+
+The calibrated fraud model and conformal salary
+model are exported into models/.
+
+Full reproduction of Part 2 requires its original
+analytical snapshot and requirements-part2.txt.
+
+### Validation
+
+- Existing automated tests: 15 passed.
+- Salary and fraud inference: locally tested.
+- Local linear SHAP contributions: tested.
+- Dataset and embedding alignment: verified.
+- Streamlit application: locally tested.
+- Minimized deployment snapshot: locally tested.
+
+Cloud deployment and cloud training verification
+are tracked separately from local validation.
+
+### Dataset Attribution
+
+See DATA_ATTRIBUTION.md for source datasets,
+licenses and transformations.
+
+
+
 An end-to-end data-mining and machine-learning project for analyzing technology job postings.
 
 The project combines:

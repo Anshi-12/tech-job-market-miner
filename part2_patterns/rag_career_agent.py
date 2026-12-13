@@ -10,6 +10,7 @@ import re
 import os
 
 from pathlib import Path
+from src.part2_data import INPUT_DIR
 from collections import Counter
 from sklearn.preprocessing import normalize
 from sentence_transformers import SentenceTransformer
@@ -30,15 +31,15 @@ def initialize_agent(api_key=None):
     global vector_index, state_indexes, association_rules, cluster_profiles
 
     jobs = pd.read_parquet(
-        DATA_DIR / "postings_clean.parquet"
+        INPUT_DIR / "postings_clean.parquet"
     )
 
     embeddings = np.load(
-        DATA_DIR / "embeddings.npy"
+        INPUT_DIR / "embeddings.npy"
     )
 
     embedding_ids = pd.read_csv(
-        DATA_DIR / "embeddings_job_ids.csv"
+        INPUT_DIR / "embeddings_job_ids.csv"
     )
 
     skills = pd.read_parquet(

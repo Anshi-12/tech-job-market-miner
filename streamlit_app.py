@@ -6,6 +6,7 @@ import networkx as nx
 import plotly.graph_objects as go
 
 from pathlib import Path
+from src.part2_data import INPUT_DIR
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "processed"
@@ -19,7 +20,7 @@ st.set_page_config(
 
 @st.cache_data
 def load_data():
-    jobs = pd.read_parquet(DATA / "postings_clean.parquet")
+    jobs = pd.read_parquet(INPUT_DIR / "postings_clean.parquet")
     skills = pd.read_parquet(DATA / "skills_long.parquet")
     return jobs, skills
 
@@ -28,14 +29,14 @@ jobs, skills = load_data()
 def show_figure(name):
     path = FIG / name
     if path.exists():
-        st.image(str(path), use_container_width=True)
+        st.image(str(path), width="stretch")
 
 def show_table(name):
     path = DATA / name
     if path.exists():
         st.dataframe(
             pd.read_csv(path),
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -59,13 +60,16 @@ page = st.sidebar.radio(
         "Model Evaluation",
         "AI Career Agent",
         "Career Chat",
-        "Part 3 Model Integration"
+        "Methodology & Model Design",
+        "Predictive Models"
     ]
 )
 
 st.sidebar.divider()
 st.sidebar.caption("CMPE 255 — Data Mining")
 st.sidebar.caption("Historical dataset: April 2024")
+st.sidebar.caption("Part 2 analytics: 23,927 postings")
+st.sidebar.caption("Part 3 salary dataset: 10,189 postings")
 
 st.title(page)
 
@@ -102,7 +106,7 @@ if page == "Market Overview":
         ).update_layout(
             yaxis={"autorange": "reversed"}
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Geographical Job Distribution")
@@ -190,7 +194,7 @@ elif page == "Skill Network":
             yaxis=dict(visible=False)
         )
 
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     else:
         st.info("Displaying the saved skill network.")
@@ -275,7 +279,7 @@ elif page == "Trends & Geography":
         color_continuous_scale="Viridis"
     )
 
-    st.plotly_chart(map_fig, use_container_width=True)
+    st.plotly_chart(map_fig, width="stretch")
     show_figure("state_salary_top15.png")
 
     st.subheader("Remote, Hybrid and On-site Analysis")
@@ -328,8 +332,12 @@ elif page == "Model Evaluation":
             f"{evaluation['Response Time (s)'].mean():.2f} s"
         )
 
-        st.dataframe(evaluation, use_container_width=True)
+        st.dataframe(evaluation, width="stretch")
         st.caption("Citation validity measures retrieved job ID matching, not complete factual accuracy.")
+
+    from app.methodology import part3_evaluation
+    part3_evaluation()
+
 
 elif page == "AI Career Agent":
 
@@ -432,7 +440,7 @@ elif page == "AI Career Agent":
                             "salary_yearly_usd",
                             "similarity"
                         ]],
-                        use_container_width=True
+                        width="stretch"
                     )
 
                     st.subheader("Recommended Skills to Learn")
@@ -443,7 +451,7 @@ elif page == "AI Career Agent":
 
                     st.dataframe(
                         missing,
-                        use_container_width=True
+                        width="stretch"
                     )
 
                     if not missing.empty:
@@ -457,7 +465,7 @@ elif page == "AI Career Agent":
                             ).update_layout(
                                 yaxis={"autorange": "reversed"}
                             ),
-                            use_container_width=True
+                            width="stretch"
                         )
 
                     if advice:
@@ -607,10 +615,12 @@ elif page == "Career Chat":
             })
 
 
-elif page == "Part 3 Model Integration":
-    st.header("Predictive Models — Team Integration")
-    st.subheader("Salary Estimator")
-    st.info("Requires Part 3's salary predictor and prediction interval interface.")
-    st.subheader("Fake-Posting Checker")
-    st.info("Requires Part 3's calibrated fraud model and SHAP explanation interface.")
-    st.caption("These are explicit integration placeholders, not model predictions.")
+
+elif page == "Predictive Models":
+    from app.predictive_pages import predictive_dashboard
+    predictive_dashboard()
+
+
+elif page == "Methodology & Model Design":
+    from app.methodology import methodology_page
+    methodology_page()
