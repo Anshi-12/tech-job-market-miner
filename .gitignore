@@ -18,3 +18,7 @@ kaggle.json
 # Kaggle download kept next to the repo
 archive/
 archive.zip
+
+.venv*/
+mlflow.db
+mlruns/
