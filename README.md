@@ -1,5 +1,18 @@
 # Tech Job-Market Miner
 
+**San José State University | CMPE 255 — Data Mining | Fall 2026**
+
+## Final Project Deliverables
+
+- [Academic Research Report (PDF)](submission/academic_report.pdf)
+- [Final Presentation (PowerPoint)](submission/presentation.pptx?raw=true)
+- [YouTube Demonstration Video](https://youtu.be/gVX8DEpKBsI)
+- [Live Streamlit Application](https://tech-job-market-miner.onrender.com)
+- [Cloud Training and Evaluation](https://github.com/Anshi-12/tech-job-market-miner/actions/runs/49085137822)
+- [Experimental Results and Supporting Materials](reports/)
+
+---
+
 ## Integrated Application
 
 The integrated Streamlit application provides:
@@ -111,30 +124,84 @@ The project addresses five major questions:
 
 ## Project Architecture
 
-```text
-Raw job data
-     |
-     v
-Part 1: Data Foundation
-     |
-     v
-Cleaned postings, validated schema, embeddings
-     |
-     v
-Part 2: Pattern Discovery
-     |
-     v
-Skills, rules, clusters, trends, RAG career agent
-     |
-     v
-Part 3: Predictive Modeling
-     |
-     v
-Fraud detection, salary prediction, explainability
-     |
-     v
-MLflow + Multi-Agent Critic + Streamlit App
+```mermaid
+flowchart TD
+    A[LinkedIn Job Postings] --> B[Part 1: Data Foundation and MLOps]
+    B --> C[Cleaning, Validation and Deduplication]
+    C --> D[Part 2: Pattern Discovery Snapshot]
+    C --> E[Part 3: Salary Modeling Snapshot]
+
+    D --> F[Text Mining and Skill Extraction]
+    F --> G[Association Rules and Skill Networks]
+    F --> H[Clustering and Demand Forecasting]
+    G --> I[FAISS and Gemini RAG]
+    H --> I
+
+    J[EMSCAD Fraud Dataset] --> K[Fraud Classification and Calibration]
+    E --> L[Salary Regression and Conformal Prediction]
+
+    K --> M[MLflow and Multi-Agent Validation]
+    L --> M
+    M --> N[GitHub Actions Cloud Training]
+
+    I --> O[Integrated Streamlit Application]
+    G --> O
+    H --> O
+    N --> O
+    O --> P[Render Production Deployment]
+
+    classDef source fill:#e0f2fe,stroke:#0369a1,color:#111
+    classDef process fill:#ede9fe,stroke:#7c3aed,color:#111
+    classDef output fill:#dcfce7,stroke:#15803d,color:#111
+
+    class A,J source
+    class B,C,D,E,F,G,H,I,K,L,M,N process
+    class O,P output
 ```
+
+---
+
+## Final Experimental Results
+
+| Component | Metric | Result |
+|---|---|---:|
+| Data Foundation | Raw job postings | 123,849 |
+| Data Cleaning | Validated Part 1 postings | 10,189 |
+| Data Quality | Handoff checks passed | 11/11 |
+| Pattern Discovery | Postings analyzed | 23,927 |
+| Skill Extraction | Technical skills identified | 101 |
+| Skill Extraction | F1 score | 91.43% |
+| Knowledge Distillation | Student inference speedup | 526x |
+| Association Mining | Association rules | 1,215 |
+| Skill Network | Nodes / Edges | 101 / 220 |
+| Job Clustering | Interpretable role clusters | 8 |
+| FAISS RAG | Valid citation identifiers | 146/146 |
+| Fraud Detection | Calibrated PR-AUC | 0.8896 |
+| Fraud Detection | Precision | 87.34% |
+| Fraud Detection | Recall | 79.77% |
+| Fraud Detection | False-positive rate | 0.59% |
+| Salary Prediction | Ridge regression RMSE | $56,332 |
+| Salary Prediction | Observed conformal coverage | 89.56% |
+| Automated Testing | Tests passed | 15/15 |
+| Multi-Agent Validation | Critic decision | GO |
+| Cloud Training | Workflow status | Successful |
+
+## Production Deployment
+
+- **Application hosting:** Render
+- **Cloud training and evaluation:** GitHub Actions
+- **Frontend:** Streamlit
+- **Experiment tracking:** MLflow
+- **Semantic retrieval:** FAISS and MiniLM
+- **Generative AI:** Gemini
+- **Predictive inference:** Scikit-learn
+
+The application integrates all three project components into a
+unified interactive platform.
+
+Results reflect historical datasets and held-out experimental
+evaluations. Citation validation does not guarantee factual accuracy,
+and experimental forecasts are not current labor-market predictions.
 
 ---
 
@@ -154,6 +221,17 @@ tech-job-market-miner/
 │   ├── 08_monitoring.ipynb
 │   └── 09_handoff_checks.ipynb
 │
+├── part2_patterns/
+│   ├── 01_text_dimred.ipynb
+│   ├── 02_distillation.ipynb
+│   ├── 03_association.ipynb
+│   ├── 04_skill_graph.ipynb
+│   ├── 05_clustering.ipynb
+│   ├── 06_trends_geo.ipynb
+│   ├── 07_rag_agent.ipynb
+│   ├── audit_completion.py
+│   └── README.md
+│
 ├── part3_modeling/
 │   ├── 01_frozen_eval.ipynb
 │   ├── 01_freeze_emscad.py
@@ -167,13 +245,21 @@ tech-job-market-miner/
 │   ├── 09_salary_uncertainty.py
 │   └── 10_mlflow_salary.py
 │
+├── app/
+│   ├── main.py
+│   ├── methodology.py
+│   └── predictive_pages.py
+│
 ├── src/
 │   ├── clean.py
 │   ├── config.py
 │   ├── embed.py
 │   ├── leakage.py
 │   ├── scratch.py
-│   └── validate.py
+│   ├── validate.py
+│   ├── predictors.py
+│   ├── part2_data.py
+│   └── export_models.py
 │
 ├── agents/
 │   └── pipeline.py
@@ -186,28 +272,52 @@ tech-job-market-miner/
 │   └── critic.md
 │
 ├── reports/
+│   ├── part1/
+│   ├── screenshots/
 │   ├── part3_report.md
 │   ├── critic_log.md
 │   ├── fraud_model_comparison.csv
 │   ├── fraud_calibration_results.csv
+│   ├── fraud_reliability_curve.png
+│   ├── fraud_global_term_importance.png
 │   ├── salary_model_comparison.csv
 │   ├── salary_uncertainty_results.csv
+│   ├── salary_prediction_scatter.png
 │   └── synthetic_data_comparison.csv
 │
 ├── data/
 │   ├── raw/
 │   ├── processed/
-│   └── eval/
+│   ├── eval/
+│   └── runtime/
+│       └── part2/
+│
+├── models/
+│   ├── fraud.joblib
+│   └── salary.joblib
 │
 ├── tests/
-├── models/
+│
+├── submission/
+│   ├── academic_report.pdf
+│   └── presentation.pptx
+│
+├── .github/
+│   └── workflows/
+│       └── cloud-training.yml
+│
+├── streamlit_app.py
+├── requirements.txt
 ├── requirements-part1.txt
+├── requirements-part2.txt
 ├── requirements-part3.txt
 ├── data_contract.yaml
+├── DATA_ATTRIBUTION.md
 └── README.md
 ```
 
 ---
+
 
 ## Datasets
 
