@@ -37,8 +37,8 @@ processing, graph analytics and generative AI.
 - Forecasting: seven-day experimental skill demand
 - Linear regression beat the naive baseline for 4 of 5 skills
 - RAG evaluation: 10 of 10 questions passed
-- Valid citation IDs: 129 of 129
-- Average RAG response time: 4.73 seconds
+- Valid citation IDs: 146 of 146
+- Average RAG response time: 4.53 seconds
 
 ## Installation
 
@@ -111,7 +111,7 @@ Never commit API credentials.
 - Salary availability varies across postings and locations.
 - Citation validation confirms retrieved job ID matching,
   not complete factual accuracy.
-- Part 3 predictive models require separate team integration.
+- Part 3 predictive models are integrated into the final application.
 
 ## Contribution
 
@@ -127,7 +127,7 @@ pattern discovery, RAG career agent and Streamlit dashboard.
 - Weekly forecasts have only three observed weeks, including partial boundary weeks. Daily holdout is a supplemental observed-day analysis. No reliable long-term prediction is claimed.
 - The upgraded career agent uses FAISS IndexFlatIP with normalized embeddings, exact state filtering, relevant association rules and role profiles. The earlier ten-question results are historical NumPy evaluation; the upgraded evaluation is saved separately when run.
 - Launch via `streamlit run app/main.py` or the original `streamlit_app.py`. Career Chat supports recent user context.
-- Part 3 salary and fraud integrations are explicitly pending; placeholders do not fabricate predictions.
+- Part 3 salary and fraud models are fully integrated into the deployed Streamlit application.
 - The gold skill labels were AI-assisted and user-reviewed; actual billing and local compute costs were not measured.
 
 ## Final FAISS Results
