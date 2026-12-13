@@ -1,0 +1,51 @@
+{
+  "kaggle_dataset": "arshkon/linkedin-job-postings",
+  "source": "local copy",
+  "retrieved_utc": "2026-12-13T02:18:24+00:00",
+  "files": [
+    {
+      "file": "companies/companies.csv",
+      "size_MB": 23.2
+    },
+    {
+      "file": "companies/company_industries.csv",
+      "size_MB": 0.78
+    },
+    {
+      "file": "companies/company_specialities.csv",
+      "size_MB": 4.43
+    },
+    {
+      "file": "companies/employee_counts.csv",
+      "size_MB": 1.04
+    },
+    {
+      "file": "jobs/benefits.csv",
+      "size_MB": 1.93
+    },
+    {
+      "file": "jobs/job_industries.csv",
+      "size_MB": 2.51
+    },
+    {
+      "file": "jobs/job_skills.csv",
+      "size_MB": 3.51
+    },
+    {
+      "file": "jobs/salaries.csv",
+      "size_MB": 2.25
+    },
+    {
+      "file": "mappings/industries.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "mappings/skills.csv",
+      "size_MB": 0.0
+    },
+    {
+      "file": "postings.csv",
+      "size_MB": 516.84
+    }
+  ]
+}

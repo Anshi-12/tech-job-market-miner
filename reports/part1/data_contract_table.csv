@@ -1,0 +1,26 @@
+column,dtype,nullable,rules,description
+job_id,int64,False,unique,LinkedIn job posting ID
+title,str,False,,Original job title
+title_clean,str,False,,Lower-cased title without seniority words or bracketed notes
+seniority,str,False,one of 9 values,"Seniority parsed from the title, falling back to LinkedIn experience level"
+company_id,float64,True,,LinkedIn company ID (float because it can be missing)
+company_name,str,True,,Company name
+location,str,True,,Location text as posted
+state,str,True,one of 51 values,Two-letter US state parsed from location (missing for remote or national postings)
+work_type,str,False,"in ['FULL_TIME', 'PART_TIME', 'CONTRACT', 'TEMPORARY', 'INTERNSHIP', 'VOLUNTEER', 'OTHER']",Employment type
+experience_level,str,True,,LinkedIn experience level as posted
+remote_allowed,bool,False,,True if the posting allows remote work
+listed_date,datetime64[ns],False,"range [2015-01-01, 2030-12-31]",Date and time the posting was listed
+pay_period,str,True,"in ['HOURLY', 'DAILY', 'WEEKLY', 'BIWEEKLY', 'MONTHLY', 'YEARLY']",Pay period of the posted salary
+salary_yearly_usd,float64,True,"range [10000, 1000000]",Posted salary converted to yearly USD. Missing when not posted. Use only this column as a salary target.
+salary_imputed,float64,False,"range [10000, 1000000]",salary_yearly_usd with missing values filled by the method chosen in notebook 06. Never use as a target.
+salary_is_imputed,bool,False,,True where salary_imputed was filled in rather than posted
+description_clean,str,False,length >= 50,"Job description with emails, phone numbers and URLs replaced by [EMAIL], [PHONE], [URL]"
+description_length,int64,False,"range [50, inf]",Number of characters in description_clean
+industries,str,True,,"Industry names joined with ""; """
+job_functions,str,True,,"LinkedIn job functions (the dataset's ""skills"" table) joined with ""; "". These are broad functions, not fine-grained skills."
+pii_email_count,int64,False,"range [0, inf]",Emails removed from the description
+pii_phone_count,int64,False,"range [0, inf]",Phone numbers removed from the description
+pii_url_count,int64,False,"range [0, inf]",URLs removed from the description
+dup_group_size,int64,False,"range [1, inf]",Number of near-duplicate postings merged into this row (1 = unique)
+tech_match_rule,str,False,"in ['title', 'job_function', 'title+job_function']",Which rule selected this posting as a tech posting

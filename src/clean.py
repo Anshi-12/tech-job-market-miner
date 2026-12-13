@@ -12,17 +12,21 @@ from .config import PAY_PERIOD_FACTOR, SALARY_MAX, SALARY_MIN
 # ---------------------------------------------------------------- tech filter
 TECH_TITLE_PATTERN = re.compile(
     r"\b("
-    r"software|developer|programmer|coder|"
+    r"software|developer|programmer|"
     r"data (scientist|engineer|analyst|architect)|analytics engineer|"
     r"machine learning|ml|mlops|ai|artificial intelligence|deep learning|nlp|computer vision|llm|"
     r"cyber ?security|information security|security (engineer|analyst|architect|operations)|"
     r"soc analyst|penetration test(er|ing)?|appsec|infosec|"
     r"devops|devsecops|sre|site reliability|cloud|platform engineer|infrastructure engineer|"
-    r"back[- ]?end|front[- ]?end|full[- ]?stack|web developer|mobile (developer|engineer|app)|ios|android|"
+    r"back[- ]?end|frontend|front[- ]end (developer|engineer|software|web|ui)|full[- ]?stack|web developer|"
+    r"mobile (developer|engineer|app)|ios|android|"
     r"database|dba|data warehouse|etl|big data|"
     r"network engineer|systems? engineer|systems? administrator|help ?desk|"
     r"qa engineer|quality assurance engineer|test automation|sdet|"
     r"blockchain|firmware|embedded software|technical product manager|solutions architect|"
+    r"technical (support|lead|project manager|program manager)|desktop support|"
+    r"network (administrator|analyst|technician)|scrum master|product owner|data modeler|"
+    r"ux|ui/ux|user experience|java|salesforce|servicenow|"
     r"information technology"
     r")\b",
     flags=re.IGNORECASE,
@@ -30,13 +34,23 @@ TECH_TITLE_PATTERN = re.compile(
 # "IT" only in capitals, so words like "it" in a title do not match
 IT_TITLE_PATTERN = re.compile(r"\bIT\b")
 
-# Job functions (LinkedIn "skills" table) that count as tech on their own
+# Titles that contain a tech word but are not tech jobs (found by reviewing the real data)
+NON_TECH_TITLE_PATTERN = re.compile(
+    r"\b(business developer|medical coder|cnc|computer numerical control|plc programmer|"
+    r"front[- ]end (entry|supervisor|manager|clerk|associate|lead|cashier)|retail|courtesy clerk)\b",
+    flags=re.IGNORECASE,
+)
+
+# LinkedIn job function recorded alongside the title rule. On the real data this function alone is far too
+# broad (it tags project architects, auto-glass technicians, worship leaders...), so it labels postings but
+# never selects them on its own.
 TECH_FUNCTIONS = {"Information Technology"}
 
 
 def tech_title_match(title: pd.Series) -> pd.Series:
     t = title.fillna("").astype(str)
-    return t.map(lambda s: bool(TECH_TITLE_PATTERN.search(s) or IT_TITLE_PATTERN.search(s)))
+    return t.map(lambda s: bool((TECH_TITLE_PATTERN.search(s) or IT_TITLE_PATTERN.search(s))
+                                and not NON_TECH_TITLE_PATTERN.search(s)))
 
 
 # ---------------------------------------------------------------- salary

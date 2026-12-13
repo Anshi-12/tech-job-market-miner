@@ -1,0 +1,5 @@
+feature,chi2,p_value,lowest % missing,highest % missing
+work_type,86.7,1.4946258130406579e-16,TEMPORARY (52.3%),VOLUNTEER (100.0%)
+seniority,184.2,1.3474286191142793e-35,manager (60.4%),unknown (82.1%)
+remote_allowed,2.4,0.120334882820271,True (68.5%),False (70.1%)
+tech_match_rule,9.3,0.0022895260739358037,title (66.9%),title+job_function (70.4%)

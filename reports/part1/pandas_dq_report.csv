@@ -1,0 +1,25 @@
+,Data Type,Missing Values%,Unique Values%,Minimum Value,Maximum Value,DQ Issue
+company_id,float64,0.66,NA,1009.0,103466352.0,"33 missing values. Impute them with mean, median, mode, or a constant value such as 123., Column has 886 outliers greater than upper bound (28376452.50) or lower than lower bound(-17007223.50). Cap them or remove them."
+job_id,int64,0.0,100,2234533717.0,3906266217.0,Possible ID column: drop before modeling step.
+title,object,0.0,67,,,No issue
+company_name,object,0.66,48,,,"33 missing values. Impute them with mean, median, mode, or a constant value such as 123., Mixed dtypes: has 2 different data types:  object,"
+location,object,0.0,17,,,Possible high cardinality column with 890 unique values: Use hash encoding or text embedding to reduce dimension.
+max_salary,float64,73.04,NA,19.0,1300000.0,"3652 missing values. Impute them with mean, median, mode, or a constant value such as 123., Column has 13 outliers greater than upper bound (449880.00) or lower than lower bound(-269800.00). Cap them or remove them."
+med_salary,float64,98.0,1,,,"Possible Zero-variance or low information colum: drop before modeling step., 4900 missing values. Impute them with mean, median, mode, or a constant value such as 123."
+min_salary,float64,73.04,NA,15.0,750000.0,"3652 missing values. Impute them with mean, median, mode, or a constant value such as 123., Column has 2 outliers greater than upper bound (312395.00) or lower than lower bound(-187325.00). Cap them or remove them., Column has a high correlation with ['max_salary']. Consider dropping one of them."
+pay_period,object,71.04,0,,,"3552 missing values. Impute them with mean, median, mode, or a constant value such as 123., 1 rare categories: ['MONTHLY']. Group them into a single category or drop the categories., Mixed dtypes: has 2 different data types:  object,"
+currency,object,71.04,0,,,"Possible Zero-variance or low information colum: drop before modeling step., 3552 missing values. Impute them with mean, median, mode, or a constant value such as 123."
+compensation_type,object,71.04,0,,,"Possible Zero-variance or low information colum: drop before modeling step., 3552 missing values. Impute them with mean, median, mode, or a constant value such as 123."
+formatted_work_type,object,0.0,0,,,"4 rare categories: ['Internship', 'Temporary', 'Other', 'Volunteer']. Group them into a single category or drop the categories."
+work_type,object,0.0,0,,,"4 rare categories: ['INTERNSHIP', 'TEMPORARY', 'OTHER', 'VOLUNTEER']. Group them into a single category or drop the categories."
+formatted_experience_level,object,28.18,0,,,"1409 missing values. Impute them with mean, median, mode, or a constant value such as 123., 2 rare categories: ['Internship', 'Executive']. Group them into a single category or drop the categories., Mixed dtypes: has 2 different data types:  object,"
+remote_allowed,object,72.64,0,,,"Possible Zero-variance or low information colum: drop before modeling step., 3632 missing values. Impute them with mean, median, mode, or a constant value such as 123."
+listed_time,object,0.0,84,,,No issue
+original_listed_time,object,0.0,81,,,No issue
+views,float64,1.3599999999999999,NA,1.0,1393.0,"68 missing values. Impute them with mean, median, mode, or a constant value such as 123., Column has 650 outliers greater than upper bound (59.00) or lower than lower bound(-29.00). Cap them or remove them."
+applies,float64,55.66,NA,1.0,625.0,"2783 missing values. Impute them with mean, median, mode, or a constant value such as 123., Column has 270 outliers greater than upper bound (37.00) or lower than lower bound(-19.00). Cap them or remove them., Column has a high correlation with ['views']. Consider dropping one of them."
+job_functions,object,2.22,4,,,"111 missing values. Impute them with mean, median, mode, or a constant value such as 123., Mixed dtypes: has 2 different data types:  object,, Possible high cardinality column with 248 unique values: Use hash encoding or text embedding to reduce dimension."
+industries,object,0.38,12,,,"19 missing values. Impute them with mean, median, mode, or a constant value such as 123., Mixed dtypes: has 2 different data types:  object,, Possible high cardinality column with 637 unique values: Use hash encoding or text embedding to reduce dimension."
+company_state,object,0.74,4,,,"37 missing values. Impute them with mean, median, mode, or a constant value such as 123., Mixed dtypes: has 2 different data types:  object,, Possible high cardinality column with 208 unique values: Use hash encoding or text embedding to reduce dimension."
+company_size,float64,3.9,NA,1.0,7.0,"195 missing values. Impute them with mean, median, mode, or a constant value such as 123."
+tech_match_rule,object,0.0,0,,,No issue

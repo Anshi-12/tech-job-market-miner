@@ -1,0 +1,11 @@
+{
+  "salary_outliers": 20,
+  "content_outliers": 44,
+  "flagged_by_each": {
+    "iforest": 102,
+    "lof": 102,
+    "autoencoder": 102
+  },
+  "contamination": 0.01,
+  "rule_for_part3": "Salary-outlier flags may filter training rows (decided before splitting) but are never model features."
+}

@@ -1,0 +1,12 @@
+check,passed,detail
+postings_clean.parquet passes the data contract,True,"10,189 rows"
+embeddings have one row per posting,True,"shape (10189, 256)"
+embedding IDs are in the same order as postings_clean,True,
+embeddings contain no NaN,True,
+embeddings are L2-normalised,True,norm range 1.0000-1.0000
+embedding metadata says which model was used,True,tfidf-svd-fallback
+outlier flags cover every posting exactly once,True,
+imputation choice is recorded,True,MICE
+imputed salaries only where salary was missing,True,
+no personal information left in descriptions,True,
+every handoff file is under GitHub's 100 MB limit,True,"postings_clean_v0.parquet 17.8 MB, postings_clean.parquet 17.8 MB, embeddings_meta.json 0.0 MB, outlier_flags.csv 1.1 MB, embeddings_job_ids.csv 0.1 MB, embeddings.npy 10.4 MB, imputation_choice.json 0.0 MB"

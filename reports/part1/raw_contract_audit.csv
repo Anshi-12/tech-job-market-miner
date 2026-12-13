@@ -1,0 +1,10 @@
+contract rule,raw-data problem,rows affected,% of rows
+job_id unique,duplicate job_id rows,0,0.0
+title not null,missing title,0,0.0
+description length >= 50,missing or under 50 characters,6,0.05
+"salary in [10k, 1M] yearly USD",salary outside range after conversion,58,0.5
+salary in USD,salary posted in another currency,1,0.01
+pay_period allowed,salary amount with unknown pay period,0,0.0
+work_type allowed,work type missing or not a standard value,32,0.27
+listed_date valid,listed time missing or unparseable,0,0.0
+state allowed (if present),location without a parseable US state,3204,27.43

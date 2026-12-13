@@ -14,3 +14,7 @@ kaggle.json
 
 # Local virtual environment
 .venv/
+
+# Kaggle download kept next to the repo
+archive/
+archive.zip
