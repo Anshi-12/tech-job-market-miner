@@ -532,7 +532,7 @@ Text mining, skill extraction, association rules, skill graphs, clustering, tren
 
 ### Part 3
 
-Fraud classification, salary regression, leakage audits, calibration, uncertainty estimation, explainability, MLflow tracking, agent skills, Planner/Worker/Critic pipeline, and Part 3 documentation.
+Fraud classification, salary regression, leakage audits, calibration, uncertainty estimation, explainability, MLflow tracking, agent skills, Planner/Worker/Critic pipeline, and documentation.
 
 ---
 
