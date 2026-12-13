@@ -1,0 +1,7 @@
+{
+  "python.testing.unittestEnabled": true,
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestArgs": ["-v", "-s", "${workspaceFolder}/tests", "-p", "test_*.py"],
+  "jupyter.interactiveWindow.creationMode": "perFile",
+  "python.analysis.extraPaths": ["${workspaceFolder}"]
+}
