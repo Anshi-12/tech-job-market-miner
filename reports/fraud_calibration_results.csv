@@ -1,0 +1,2 @@
+threshold_selected_on,max_false_positive_rate,selected_threshold,test_pr_auc,test_brier_score,test_precision,test_recall,test_false_positive_rate
+training out-of-fold probabilities,0.05,0.31,0.8895551295972887,0.01248743750487923,0.8734177215189873,0.7976878612716763,0.0058771672054069935

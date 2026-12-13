@@ -1,0 +1,61 @@
+feature,coefficient,direction
+"categorical__location_Los Gatos, CA",47904.39198297662,higher_salary
+"categorical__location_New York, United States",42296.061573395644,higher_salary
+categorical__location_Greater Chicago Area,35944.49671005622,higher_salary
+categorical__experience_level_Executive,34522.42287682805,higher_salary
+categorical__seniority_executive,32848.18663066768,higher_salary
+"categorical__location_New York, NY",29757.51339292485,higher_salary
+text__trading,28421.33612790695,higher_salary
+categorical__seniority_director,25521.692839556556,higher_salary
+"categorical__location_San Jose, CA",23852.865470501652,higher_salary
+text__software engineer,23551.637397301194,higher_salary
+categorical__state_CA,22642.191662257243,higher_salary
+"categorical__location_San Mateo, CA",21710.569586623194,higher_salary
+text__engineer,21549.486268584635,higher_salary
+"categorical__location_Jersey City, NJ",20930.171109680796,higher_salary
+"categorical__location_Columbus, OH",20829.993496738003,higher_salary
+text__latency,20538.713693084006,higher_salary
+text__low latency,19972.798867342954,higher_salary
+categorical__state_WA,19049.681648336275,higher_salary
+text__trading firm,17934.647196564,higher_salary
+text__firm,17845.16048207063,higher_salary
+"categorical__location_San Francisco, CA",17506.05894951207,higher_salary
+text__netflix,17191.52900830393,higher_salary
+text__goliath,17162.467490371193,higher_salary
+text__equities,15768.551550795393,higher_salary
+categorical__seniority_lead,15260.364022074555,higher_salary
+"categorical__location_Foster City, CA",14750.14301027869,higher_salary
+text__low,14589.948159269497,higher_salary
+text__quantitative,14448.500270240958,higher_salary
+categorical__state_Unknown,13673.024209816891,higher_salary
+text__hedge,13494.31807468114,higher_salary
+categorical__seniority_intern,-38114.151347362094,lower_salary
+categorical__experience_level_Internship,-27189.007188884538,lower_salary
+categorical__seniority_entry,-25100.265435680685,lower_salary
+text__it,-15934.93289651707,lower_salary
+"categorical__location_San Diego, CA",-15562.613322508441,lower_salary
+categorical__seniority_unknown,-14429.260957845947,lower_salary
+categorical__experience_level_Associate,-14148.060692411447,lower_salary
+"categorical__location_Austin, Texas Metropolitan Area",-13898.600037648965,lower_salary
+categorical__state_KY,-13822.637989432307,lower_salary
+text__support,-13119.760073155303,lower_salary
+text__technical support,-12865.571361491946,lower_salary
+text__analyst,-12827.21408391984,lower_salary
+text__technician,-12672.813083646108,lower_salary
+text__desktop,-12395.817577964854,lower_salary
+categorical__location_Washington DC-Baltimore Area,-11995.774189219352,lower_salary
+text__desk,-11855.894374500933,lower_salary
+text__troubleshooting,-10993.449894897583,lower_salary
+"categorical__location_Torrance, CA",-10794.473507492272,lower_salary
+text__clients,-10716.603543044457,lower_salary
+text__duties,-10438.614162208138,lower_salary
+text__specialist,-10223.08641515761,lower_salary
+text__microsoft,-9902.476297463572,lower_salary
+text__required,-9809.29086898228,lower_salary
+categorical__state_NV,-9807.61748376664,lower_salary
+"categorical__location_Santa Barbara, CA",-9766.42456032493,lower_salary
+text__it support,-9674.712285105641,lower_salary
+text__network,-9533.891290174977,lower_salary
+text__support specialist,-9468.864288858345,lower_salary
+text__information,-9424.323196439265,lower_salary
+text__education,-9246.523723054674,lower_salary
